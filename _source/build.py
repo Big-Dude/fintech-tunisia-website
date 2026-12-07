@@ -15,6 +15,7 @@ import extra as XP
 import remit as RM
 import fxpages as FX
 import ads as AD
+import summit as SM
 from i18n_extra import NAV, GOATCOUNTER, X as XX, ABOUT, EDITORIAL, CORRECTIONS
 
 MODE = sys.argv[1] if len(sys.argv) > 1 else "live"
@@ -90,6 +91,7 @@ def path_of(lang, kind, key=None):
         "programs": f"{pre}programs.html", "contact": f"{pre}contact.html", "feed": f"{pre}feed.xml",
         "remit": pre + {"en": "send-money-to-tunisia.html", "fr": "envoyer-de-l-argent-en-tunisie.html", "ar": "send-money-to-tunisia.html"}[lang],
         "about": f"{pre}about.html", "editorial": f"{pre}editorial-policy.html", "corrections": f"{pre}corrections.html",
+        "summit": f"{pre}summit.html",
         "fx": pre + (FX.SLUG[lang].get(key, "") if key else ""),
         "directory": f"{pre}directory/index.html", "company": f"{pre}directory/{key}.html", "tracker": f"{pre}regulation-tracker.html",
     }[kind]
@@ -265,7 +267,7 @@ def head(page, L, title, desc, canonical_path, alt_paths, og_image, og_type="web
 
 def header(page, L, active, alts):
     t = T[L]
-    links = [("articles", path_of(L, "blog")), ("remit", path_of(L, "remit")), ("directory", path_of(L, "directory")), ("tracker", path_of(L, "tracker")),
+    links = [("articles", path_of(L, "blog")), ("remit", path_of(L, "remit")), ("summit", path_of(L, "summit")), ("directory", path_of(L, "directory")), ("tracker", path_of(L, "tracker")),
              ("programs", path_of(L, "programs")), ("about", path_of(L, "about")), ("contact", path_of(L, "contact"))]
     lab = lambda k: NAV[L].get(k) or t.get(k) or CAT[L][k]
     nav = "".join(f'<a href="{page.rel(p)}"{AC if k==active else ""}>{E(lab(k))}</a>' for k, p in links)
@@ -328,6 +330,7 @@ def footer(page, L):
         <a href="{page.rel(path_of(L,'directory'))}">{XX[L]['tool_dir']}</a>
         <a href="{page.rel(path_of(L,'tracker'))}">{XX[L]['tool_reg']}</a>
         <a href="{page.rel(path_of(L,'remit'))}">{RM.R[L]['eyebrow']}</a>
+        <a href="{page.rel(path_of(L,'summit'))}">{SM.T[L]['h1']}</a>
         <a href="{page.rel(path_of(L,'programs'))}">{t['programs']}</a>
         <a href="{page.rel(path_of(L,'feed'))}">RSS</a>
       </div>
@@ -746,6 +749,7 @@ def build_sitemap():
     add("about", prio="0.5"); add("editorial", prio="0.4"); add("corrections", prio="0.3")
     add("directory", prio="0.9"); add("tracker", lastmod=XP.TRACKER["updated"], prio="0.9")
     add("remit", lastmod=RM.FX["date"], prio="0.9")
+    add("summit", prio="0.8")
     for c in FX.CURS: add("fx", c, lastmod=FX.DATES[-1], prio="0.8")
     for c in XP.companies: add("company", c["slug"], c.get("last_verified", BUILD_DATE), "0.7")
     for p in posts: add("post", p["slug"], p["modified"], "0.8", p["slug"])
@@ -796,6 +800,7 @@ def main():
     XP.build_all(sys.modules[__name__])
     RM.build(sys.modules[__name__])
     FX.build(sys.modules[__name__])
+    SM.build(sys.modules[__name__])
     build_404(); build_sitemap()
     # old URLs -> new
     redirect("news.html", path_of("en", "blog"))

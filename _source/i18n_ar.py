@@ -89,7 +89,7 @@ i18n.CONTACT["ar"] = {
 }
 
 X = i18n_extra
-X.NAV["ar"] = {"directory": "الدليل", "tracker": "التشريعات", "about": "من نحن", "remit": "تحويل الأموال"}
+X.NAV["ar"] = {"directory": "الدليل", "tracker": "التشريعات", "about": "من نحن", "remit": "تحويل الأموال", "summit": "قمة 2027"}
 X.DIR_CAT["ar"] = {"payments": "المدفوعات", "wallet": "محفظة إلكترونية", "gateway": "بوابة دفع", "infrastructure": "بنية الدفع",
                    "lending": "القروض والتمويل الصغير", "insurtech": "تكنولوجيا التأمين", "regtech": "التكنولوجيا التنظيمية", "crowdfunding": "التمويل التشاركي",
                    "b2b-finance": "برمجيات مالية للمؤسسات", "remittance": "التحويلات والصرف", "banking-tech": "برمجيات بنكية", "crypto": "العملات المشفرة"}

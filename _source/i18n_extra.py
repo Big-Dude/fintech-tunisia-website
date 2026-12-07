@@ -3,8 +3,8 @@
 GOATCOUNTER = "fintechtunisia"   # https://fintechtunisia.goatcounter.com
 
 NAV = {
-    "en": {"directory": "Directory", "tracker": "Regulation", "about": "About", "remit": "Send money"},
-    "fr": {"directory": "Annuaire", "tracker": "Réglementation", "about": "À propos", "remit": "Transferts"},
+    "en": {"directory": "Directory", "tracker": "Regulation", "about": "About", "remit": "Send money", "summit": "Summit 2027"},
+    "fr": {"directory": "Annuaire", "tracker": "Réglementation", "about": "À propos", "remit": "Transferts", "summit": "Summit 2027"},
 }
 
 DIR_CAT = {
