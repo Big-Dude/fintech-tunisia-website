@@ -771,6 +771,11 @@ def build_assets():
     for p in posts:
         svg = cover_svg(p["slug"], p["category"], p.get("cover_motif"), variant=p["variant"])
         open(os.path.join(OUT, "assets", "covers", p["slug"] + ".svg"), "w").write(svg)
+    soc = os.path.join(HERE, "social")
+    if os.path.isdir(soc):
+        os.makedirs(os.path.join(OUT, "assets", "social"), exist_ok=True)
+        for n in os.listdir(soc):
+            if n.endswith(".jpg"): shutil.copy(os.path.join(soc, n), os.path.join(OUT, "assets", "social", n))
     og_dir = os.path.join(HERE, "og")
     if os.path.isdir(og_dir):
         shutil.copytree(og_dir, os.path.join(OUT, "assets", "og"), dirs_exist_ok=True)
