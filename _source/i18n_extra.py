@@ -102,7 +102,7 @@ X = {
 ABOUT = {
     "en": {
         "title": "About Fintech Tunisia | Independent Fintech Publication",
-        "desc": "Fintech Tunisia is an independent, bilingual publication based in Tunis covering fintech in Tunisia and Africa, with sourced reporting, a directory and programs.",
+        "desc": "Fintech Tunisia is an independent, trilingual publication based in Tunis covering fintech in Tunisia and Africa, with sourced reporting, a directory and programs.",
         "h1": "About Fintech Tunisia",
         "lead": "An independent publication based in Tunis that explains fintech in Tunisia and across Africa, in English and French.",
         "md": """## Who we are
@@ -133,7 +133,7 @@ Write to us at **hello@fintechtunisia.com** or through the [contact form](CONTAC
     },
     "fr": {
         "title": "À propos de Fintech Tunisia | Média fintech indépendant",
-        "desc": "Fintech Tunisia est un média indépendant et bilingue basé à Tunis qui couvre la fintech en Tunisie et en Afrique : articles sourcés, annuaire et programmes.",
+        "desc": "Fintech Tunisia est un média indépendant et trilingue basé à Tunis qui couvre la fintech en Tunisie et en Afrique : articles sourcés, annuaire et programmes.",
         "h1": "À propos de Fintech Tunisia",
         "lead": "Un média indépendant basé à Tunis qui décrypte la fintech en Tunisie et en Afrique, en français et en anglais.",
         "md": """## Qui sommes-nous

@@ -16,6 +16,7 @@ import remit as RM
 import fxpages as FX
 import ads as AD
 import summit as SM
+import hero_anim as HA
 from i18n_extra import NAV, GOATCOUNTER, X as XX, ABOUT, EDITORIAL, CORRECTIONS
 
 MODE = sys.argv[1] if len(sys.argv) > 1 else "live"
@@ -623,6 +624,7 @@ def build_home(L):
     h += f"""
 <section class="home-hero"><div class="wrap hero-grid">
   <div class="hero-copy">
+    {HA.svg(SITE_NAME)}
     <span class="eyebrow">{c['eyebrow']}</span>
     <h1>{c['h1a']} <span>{c['h1b']}</span></h1>
     <p class="lead">{c['lead']}</p>
