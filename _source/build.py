@@ -276,7 +276,7 @@ def header(page, L, active, alts):
     return f"""
 <header class="site-header">
   <div class="wrap nav">
-    <a class="logo" href="{page.rel(path_of(L,'home'))}" aria-label="{SITE_NAME} — {t['home']}"><img src="{page.rel('assets/logo.png')}" alt="{SITE_NAME}" width="122" height="38"></a>
+    <a class="logo" href="{page.rel(path_of(L,'home'))}" aria-label="{SITE_NAME} — {t['home']}"><img src="{page.rel('assets/logo.svg')}" alt="{SITE_NAME}" width="122" height="38"></a>
     <nav class="links" id="site-nav" aria-label="Main">{nav}</nav>
     <div class="nav-right">
       <div class="langs" role="group" aria-label="{t['language']}">{ICON['globe']}{langs}</div>
@@ -771,7 +771,7 @@ def build_feed(L):
 
 def build_assets():
     os.makedirs(os.path.join(OUT, "assets", "covers"), exist_ok=True)
-    for name in ("site.css", "site.js", "favicon.svg", "logo.png", "rtl.css", "remit.js", "fx.js"):
+    for name in ("site.css", "site.js", "favicon.svg", "logo.png", "logo.svg", "rtl.css", "remit.js", "fx.js"):
         shutil.copy(os.path.join(HERE, "static", name), os.path.join(OUT, "assets", name))
     shutil.copytree(os.path.join(HERE, "static", "fonts"), os.path.join(OUT, "assets", "fonts"), dirs_exist_ok=True)
     for p in posts:
