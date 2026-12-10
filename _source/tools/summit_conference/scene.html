@@ -1,0 +1,127 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:PlexAr;src:url(ibm-plex-sans-arabic-700.woff2);font-weight:700}
+*{margin:0;box-sizing:border-box}html,body{width:1280px;height:720px;overflow:hidden;background:#000}
+canvas{display:block}
+#ov{position:absolute;inset:0;font-family:Inter,PlexAr,sans-serif;color:#F3F1EC;pointer-events:none}
+.t{position:absolute;opacity:0}
+.k{font-weight:800;font-size:22px;letter-spacing:.18em;text-transform:uppercase;color:#FF6B6F}
+.h{font-family:'Inter Display',Inter,PlexAr,sans-serif;font-weight:800;font-size:64px;line-height:1.04;letter-spacing:-.02em;text-shadow:0 4px 30px #000}
+.sub{font-weight:600;font-size:28px;color:#E9E6E0;margin-top:10px;text-shadow:0 2px 16px #000}
+.bl{left:80px;bottom:80px;max-width:900px}
+.ctr{left:0;right:0;top:50%;transform:translateY(-50%);text-align:center}
+#end{position:absolute;inset:0;background:linear-gradient(90deg,#0d0f13f2 0%,#0d0f13d9 55%,#0d0f1300 100%);opacity:0;display:flex;flex-direction:column;justify-content:center;padding:0 90px}
+#end svg{width:360px;overflow:visible}
+.endt{font-family:'Inter Display',Inter,PlexAr,sans-serif;font-weight:800;font-size:72px;line-height:1;margin-top:24px;letter-spacing:-.03em}.endt em{font-style:normal;color:#E31E24}
+.when{font-size:40px;font-weight:800;margin-top:22px}.where{font-size:30px;color:#FF8A8D;margin-top:6px;font-weight:600}
+.foot{display:flex;gap:28px;align-items:center;margin-top:36px;font-size:28px}
+.url{font-weight:800;direction:ltr}.cta{background:#E31E24;color:#fff;font-weight:800;padding:12px 24px;border-radius:999px;font-size:26px}
+.bar{position:absolute;top:0;bottom:0;left:0;width:10px;background:#E31E24}
+[dir=rtl] .bar{left:auto;right:0}[dir=rtl] .bl{left:auto;right:80px}[dir=rtl] .k{letter-spacing:0}[dir=rtl] .h,[dir=rtl] .endt{letter-spacing:0}
+[dir=rtl] #end{background:linear-gradient(270deg,#0d0f13f2 0%,#0d0f13d9 55%,#0d0f1300 100%)}
+</style></head><body><div id="ov"></div>
+<script type="module">
+import * as THREE from './node_modules/three/build/three.module.js';
+const q=new URLSearchParams(location.search), L=q.get('lang')||'en', RTL=L==='ar';
+const TX={en:{k1:'Fintech Tunisia Summit 2027',h1:'Where Tunisian finance meets.',k2:'One room',h2:'Banks. Fintechs. Wallets.<br>Remittances. Regulators.',h3:'400 decision makers.',s3:'40+ speakers · Keynotes · Panels · B2B meetings · Awards',
+  when:'Thursday 23 September 2027',where:'Tunis · Les Berges du Lac',cta:'Sponsors: limited packages',summit:'Summit 2027',led2:'PAYMENTS · WALLETS · AI',led3:'23 · 09 · 2027'},
+ fr:{k1:'Fintech Tunisia Summit 2027',h1:'Là où la finance tunisienne se rencontre.',k2:'Une salle',h2:'Banques. Fintechs. Wallets.<br>Transferts. Régulateurs.',h3:'400 décideurs.',s3:'40+ intervenants · Keynotes · Panels · Rendez-vous B2B · Awards',
+  when:'Jeudi 23 septembre 2027',where:'Tunis · Les Berges du Lac',cta:'Sponsors : places limitées',summit:'Summit 2027',led2:'PAIEMENTS · WALLETS · IA',led3:'23 · 09 · 2027'},
+ ar:{k1:'قمة Fintech Tunisia 2027',h1:'حيث تلتقي المالية التونسية.',k2:'قاعة واحدة',h2:'بنوك. شركات تكنولوجيا مالية. محافظ.<br>تحويلات. جهات تنظيمية.',h3:'400 صانع قرار.',s3:'+40 متحدثًا · كلمات · جلسات · لقاءات أعمال · جوائز',
+  when:'الخميس 23 سبتمبر 2027',where:'تونس · ضفاف البحيرة',cta:'الرعاة: باقات محدودة',summit:'قمة 2027',led2:'PAYMENTS · WALLETS · AI',led3:'23 · 09 · 2027'}}[L];
+document.documentElement.dir=RTL?'rtl':'ltr';
+const P=await (await fetch('logo_paths.json')).json();
+const logoSVG=(w)=>`<svg viewBox="0 -40 2158 760" style="width:${w}px;overflow:visible"><g fill-rule="evenodd"><path fill="#F3F1EC" d="${P.fin}"/><path fill="#F3F1EC" d="${P.ech}"/><path fill="#F3F1EC" d="${P.uni}"/><path fill="#E31E24" d="${P.red}"/></g></svg>`;
+const ov=document.getElementById('ov');
+ov.innerHTML=`<div class="bar"></div>
+<div class="t bl" id="t1"><div class="k">${TX.k1}</div><div class="h">${TX.h1}</div></div>
+<div class="t bl" id="t2"><div class="k">${TX.k2}</div><div class="h">${TX.h2}</div></div>
+<div class="t bl" id="t3"><div class="h">${TX.h3}</div><div class="sub">${TX.s3}</div></div>
+<div id="end">${logoSVG(360)}<div class="endt">${RTL?'<em>قمة</em> Fintech Tunisia <em>2027</em>':'Fintech Tunisia <em>'+TX.summit+'</em>'}</div><div class="when">${TX.when}</div><div class="where">${TX.where}</div>
+<div class="foot"><span class="url">fintechtunisia.com/summit</span><span class="cta">${TX.cta}</span></div></div>`;
+await document.fonts.ready;
+// ---------- three ----------
+const W=1280,H=720;
+const renderer=new THREE.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});
+renderer.setSize(W,H); renderer.setPixelRatio(1); renderer.toneMapping=THREE.ACESFilmicToneMapping; renderer.outputColorSpace=THREE.SRGBColorSpace;
+document.body.prepend(renderer.domElement);
+const scene=new THREE.Scene(); scene.background=new THREE.Color(0x07080b); scene.fog=new THREE.FogExp2(0x0a0b10,0.022);
+const cam=new THREE.PerspectiveCamera(45,W/H,0.1,300);
+scene.add(new THREE.HemisphereLight(0x8899bb,0x110808,0.35));
+// floor + walls
+const floor=new THREE.Mesh(new THREE.PlaneGeometry(120,120),new THREE.MeshStandardMaterial({color:0x14151a,roughness:.85}));floor.rotation.x=-Math.PI/2;scene.add(floor);
+const wallM=new THREE.MeshStandardMaterial({color:0x0c0d11,roughness:1});
+const back=new THREE.Mesh(new THREE.PlaneGeometry(120,40),wallM);back.position.set(0,20,-34);scene.add(back);
+for(const s of [-1,1]){const w=new THREE.Mesh(new THREE.PlaneGeometry(120,40),wallM);w.rotation.y=-s*Math.PI/2;w.position.set(s*30,20,0);scene.add(w);
+ for(let i=0;i<7;i++){const strip=new THREE.Mesh(new THREE.BoxGeometry(.15,10,.4),new THREE.MeshBasicMaterial({color:0xe31e24}));strip.position.set(s*29.8,7,-26+i*8);scene.add(strip);}}
+// stage
+const stage=new THREE.Mesh(new THREE.BoxGeometry(34,1.2,12),new THREE.MeshStandardMaterial({color:0x1b1d23,roughness:.5,metalness:.2}));stage.position.set(0,.6,-26);scene.add(stage);
+const edge=new THREE.Mesh(new THREE.BoxGeometry(34,.12,.12),new THREE.MeshBasicMaterial({color:0xe31e24}));edge.position.set(0,1.22,-20);scene.add(edge);
+// LED wall (canvas texture)
+const lc=document.createElement('canvas');lc.width=1600;lc.height=640;const lx=lc.getContext('2d');
+const ledTex=new THREE.CanvasTexture(lc);ledTex.colorSpace=THREE.SRGBColorSpace;
+const led=new THREE.Mesh(new THREE.PlaneGeometry(26,10.4),new THREE.MeshBasicMaterial({map:ledTex,toneMapped:false,fog:false}));led.position.set(0,7.6,-31.5);scene.add(led);
+const ledFrame=new THREE.Mesh(new THREE.BoxGeometry(26.8,11.2,.3),new THREE.MeshStandardMaterial({color:0x050507}));ledFrame.position.set(0,7.6,-31.7);scene.add(ledFrame);
+// side screens
+const sc=document.createElement('canvas');sc.width=400;sc.height=700;const sx=sc.getContext('2d');const sTex=new THREE.CanvasTexture(sc);sTex.colorSpace=THREE.SRGBColorSpace;
+for(const s of[-1,1]){const m=new THREE.Mesh(new THREE.PlaneGeometry(4.6,8),new THREE.MeshBasicMaterial({map:sTex,toneMapped:false,fog:false}));m.position.set(s*17.5,6.2,-30.5);m.rotation.y=-s*0.25;scene.add(m);}
+const paths={};for(const k of['fin','ech','uni','red'])paths[k]=new Path2D(P[k]);
+function drawLogo(ctx,x,y,w){const s=w/2158;ctx.save();ctx.translate(x,y);ctx.scale(s,s);ctx.fillStyle='#F3F1EC';for(const k of['fin','ech','uni'])ctx.fill(paths[k],'evenodd');ctx.fillStyle='#E31E24';ctx.fill(paths.red,'evenodd');ctx.restore();}
+function drawLED(t){const c=lx;c.fillStyle='#0b0c10';c.fillRect(0,0,1600,640);
+ const g=c.createRadialGradient(1300,80,50,1300,80,900);g.addColorStop(0,'#3a1214');g.addColorStop(1,'#0b0c10');c.fillStyle=g;c.fillRect(0,0,1600,640);
+ c.strokeStyle='#ffffff10';for(let i=0;i<1600;i+=40){c.beginPath();c.moveTo(i+((t*30)%40),0);c.lineTo(i+((t*30)%40),640);c.stroke();}
+ const ph=Math.floor(t/4.5)%3;
+ if(ph===0){drawLogo(c,330,150,940);c.fillStyle='#E31E24';c.font='800 92px Inter, PlexAr, sans-serif';c.textAlign='center';c.fillText(RTL?'قمة 2027':'SUMMIT 2027',800,560);}
+ else if(ph===1){c.fillStyle='#F3F1EC';c.font='800 96px Inter, sans-serif';c.textAlign='center';c.fillText(TX.led2,800,300);c.fillStyle='#E31E24';c.fillRect(560,360,480,10);c.font='600 52px Inter, sans-serif';c.fillStyle='#C9CCD3';c.fillText('fintechtunisia.com/summit',800,450);}
+ else{c.fillStyle='#F3F1EC';c.font='800 190px Inter, sans-serif';c.textAlign='center';c.fillText(TX.led3,800,380);c.font='700 56px Inter, PlexAr, sans-serif';c.fillStyle='#FF6B6F';c.fillText('TUNIS',800,480);}
+ // scanline sweep
+ const sy=(t*220)%800-80;const sg=c.createLinearGradient(0,sy-60,0,sy+60);sg.addColorStop(0,'#ffffff00');sg.addColorStop(.5,'#ffffff12');sg.addColorStop(1,'#ffffff00');c.fillStyle=sg;c.fillRect(0,sy-60,1600,120);
+ ledTex.needsUpdate=true;
+ sx.fillStyle='#0b0c10';sx.fillRect(0,0,400,700);sx.fillStyle='#E31E24';sx.fillRect(0,0,400,12);drawLogo(sx,40,280,320);sx.fillStyle='#C9CCD3';sx.font='700 30px Inter, sans-serif';sx.textAlign='center';sx.fillText('23.09.2027',200,500);sTex.needsUpdate=true;}
+// lectern + speaker
+const red=new THREE.MeshStandardMaterial({color:0xe31e24,roughness:.4});
+const lect=new THREE.Mesh(new THREE.BoxGeometry(1.6,2.2,1),red);lect.position.set(8,2.3,-23);scene.add(lect);
+const skin=new THREE.MeshStandardMaterial({color:0xb8835a,roughness:.7}), suit=new THREE.MeshStandardMaterial({color:0x1d2433,roughness:.6});
+const spk=new THREE.Group();const body=new THREE.Mesh(new THREE.CylinderGeometry(.42,.5,2,16),suit);body.position.y=2.2;const head=new THREE.Mesh(new THREE.SphereGeometry(.32,20,16),skin);head.position.y=3.55;spk.add(body,head);spk.position.set(8,1.2,-24);scene.add(spk);
+// panel chairs and panelists
+for(let i=0;i<4;i++){const g=new THREE.Group();const b=new THREE.Mesh(new THREE.CylinderGeometry(.38,.46,1.5,14),new THREE.MeshStandardMaterial({color:[0x2b3445,0x3b2a2a,0x24303a,0x2e2e36][i]}));b.position.y=1.9;const h=new THREE.Mesh(new THREE.SphereGeometry(.3,18,14),skin);h.position.y=3;g.add(b,h);
+ const ch=new THREE.Mesh(new THREE.BoxGeometry(1.1,.9,1.1),new THREE.MeshStandardMaterial({color:0xf3f1ec}));ch.position.y=1.6;g.add(ch);g.position.set(-10+i*3.2,0.6,-25);g.rotation.y=.25;scene.add(g);}
+// audience
+const people=[];const seatM=new THREE.MeshStandardMaterial({color:0x2a1416,roughness:.8});
+const shirt=[0x1e2330,0x2a2f3a,0x33363d,0x3b2c2c,0x23303a,0x2c2c2c,0x41454f];
+const bodyG=new THREE.CapsuleGeometry(.42,.7,4,10),headG=new THREE.SphereGeometry(.27,14,12),seatG=new THREE.BoxGeometry(1.1,1.2,.9);
+let seed=11;const rnd=()=>(seed=seed*16807%2147483647)/2147483647;
+for(let r=0;r<13;r++){const z=-14+r*2.2, n=18+Math.floor(r*0.6), y=r*0.32;
+ for(let j=0;j<n;j++){const x=(j-(n-1)/2)*1.45; if(Math.abs(x)<1.2) continue;
+  const seat=new THREE.Mesh(seatG,seatM);seat.position.set(x,.6+y,z+.3);scene.add(seat);
+  if(rnd()<0.9){const g=new THREE.Group();const b=new THREE.Mesh(bodyG,new THREE.MeshStandardMaterial({color:shirt[Math.floor(rnd()*shirt.length)],roughness:.8}));b.position.y=1.35;
+   const h=new THREE.Mesh(headG,new THREE.MeshStandardMaterial({color:[0x8d5a3b,0xb8835a,0xd2a07a,0x6e4630,0x1a1414][Math.floor(rnd()*5)],roughness:.7}));h.position.y=2.15;g.add(b,h);g.position.set(x+(rnd()-.5)*.15,y,z);scene.add(g);people.push({g,h,ph:rnd()*6.28});}}}
+// spotlights with visible beams
+const beams=[];const beamM=new THREE.MeshBasicMaterial({color:0xfff1dc,transparent:true,opacity:.045,blending:THREE.AdditiveBlending,depthWrite:false,side:THREE.DoubleSide});
+for(const [x,c] of [[-12,0xffffff],[0,0xff3b40],[12,0xffffff],[-22,0xff3b40],[22,0xff3b40]]){
+ const sp=new THREE.SpotLight(c,c===0xffffff?260:160,60,0.32,0.5,1.4);sp.position.set(x,22,-12);sp.target.position.set(x*0.4,1,-24);scene.add(sp,sp.target);
+ const cone=new THREE.Mesh(new THREE.ConeGeometry(4.5,24,24,1,true),beamM.clone());cone.material.color.setHex(c);cone.position.set(x,10,-12);scene.add(cone);beams.push({sp,cone,x});}
+const fill=new THREE.PointLight(0xffd9c0,60,40,1.6);fill.position.set(0,8,-14);scene.add(fill);
+const ledGlow=new THREE.PointLight(0xe31e24,90,40,1.4);ledGlow.position.set(0,7,-27);scene.add(ledGlow);
+// camera flashes
+const flashes=[];for(let i=0;i<10;i++){const s=new THREE.Mesh(new THREE.SphereGeometry(.14,8,6),new THREE.MeshBasicMaterial({color:0xffffff,transparent:true,opacity:0}));s.position.set((rnd()-.5)*26,2.4+rnd()*3,-12+rnd()*24);scene.add(s);flashes.push({s,t0:rnd()*20});}
+const ease=x=>x<0?0:x>1?1:x*x*(3-2*x);
+const lerp=(a,b,k)=>a+(b-a)*k;
+function camAt(t){ // keyframes
+ const K=[[0,[0,13,30],[0,4,-24]],[6,[0,7,10],[0,5,-26]],[11,[-9,4.2,-4],[2,5,-28]],[15.5,[9,5,2],[0,6.5,-30]],[20,[3,6,14],[0,6,-30]]];
+ let i=0;while(i<K.length-2&&t>K[i+1][0])i++;const a=K[i],b=K[i+1];const k=ease((t-a[0])/(b[0]-a[0]));
+ cam.position.set(...a[1].map((v,n)=>lerp(v,b[1][n],k)));const tg=a[2].map((v,n)=>lerp(v,b[2][n],k));cam.lookAt(new THREE.Vector3(...tg));}
+function op(t,a,b,f=.5){return Math.max(0,Math.min(1,(t-a)/f,(b-t)/f));}
+window.renderAt=(t)=>{
+ camAt(t);drawLED(t);
+ beams.forEach((b,i)=>{const a=Math.sin(t*.7+i*1.7)*0.35;const tx=b.x*0.4+Math.sin(t*.6+i)*6;b.sp.target.position.set(tx,1,-22+Math.cos(t*.5+i)*4);
+  b.cone.position.set((b.x+tx)/2,11,(-12-22)/2);b.cone.lookAt(b.x,22,-12);b.cone.rotateX(-Math.PI/2);});
+ people.forEach(p=>{p.h.position.y=2.15+Math.sin(t*1.6+p.ph)*.03;p.g.rotation.y=Math.sin(t*.4+p.ph)*.12;});
+ spk.rotation.y=Math.sin(t*.8)*.35;head.position.y=3.55+Math.sin(t*3)*.02;
+ flashes.forEach(f=>{const d=((t-f.t0)%3.3+3.3)%3.3;f.s.material.opacity=d<.12?1-d/.12:0;});
+ renderer.render(scene,cam);
+ const set=(id,o)=>{const e=document.getElementById(id);e.style.opacity=o;e.style.transform=`translateY(${(1-Math.min(1,o*1.5))*20}px)`;};
+ set('t1',op(t,1.0,5.6));set('t2',op(t,6.6,10.8));set('t3',op(t,11.6,15.6));
+ const e=document.getElementById('end');e.style.opacity=Math.min(1,Math.max(0,(t-16.2)/.8));
+};
+window.ready=true;
+</script></body></html>
