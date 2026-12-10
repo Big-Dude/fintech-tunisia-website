@@ -118,6 +118,7 @@ def _page(B, L):
   <p class="sm-lead">{E(t['lead'])}</p>
   <div class="sm-ctas"><a class="btn btn-primary" href="#interest" data-role="sponsor">{E(t['cta1'])}</a><a class="btn sm-ghost" href="#interest">{E(t['cta2'])}</a></div>
   <div class="sm-facts">{facts}</div>
+  <div class="sm-video"><video src="{page.rel(f'assets/video/summit-2027-{L}.mp4')}" poster="{page.rel(f'assets/video/summit-2027-{L}.jpg')}" autoplay muted loop playsinline preload="metadata" aria-label="{E(t['h1'])}, {E(t['when'])}" width="1280" height="720"></video></div>
 </div></section>
 <section class="sec"><div class="wrap">
   <h2>{E(t['who_h'])}</h2><div class="chips sm-chips">{who}</div>
@@ -155,6 +156,6 @@ def _page(B, L):
     <p class="form-ok" role="status">{E(t['ok'])}</p>
   </form></div>
 </div></section>
-<script>document.querySelectorAll('[data-role]').forEach(function(a){{a.addEventListener('click',function(){{var s=document.getElementById('cf-subject');if(s)s.value=a.getAttribute('data-role');}});}});</script>"""
+<script>(function(){{var v=document.querySelector('.sm-video video');if(v&&window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches){{v.removeAttribute('autoplay');v.pause();v.controls=true;}}}})();document.querySelectorAll('[data-role]').forEach(function(a){{a.addEventListener('click',function(){{var s=document.getElementById('cf-subject');if(s)s.value=a.getAttribute('data-role');}});}});</script>"""
     h += B.footer(page, L)
     B.write(path, h)
