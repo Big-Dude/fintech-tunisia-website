@@ -694,6 +694,7 @@ def build_contact(L):
   <div class="contact-card">
     <h2>{c['details']}</h2>
     <dl><dt>{c['address']}</dt><dd>{c['address_v']}</dd><dt>{c['email']}</dt><dd><a href="mailto:{EMAIL}">{EMAIL}</a></dd><dt>{c['hours']}</dt><dd>{c['hours_v']}</dd></dl>
+    <p style="margin:18px 0 0"><a class="btn btn-primary" href="{SM.BOOK}" target="_blank" rel="noopener" data-goatcounter-click="book-call-contact">{SM.T[L]['book']}</a></p>
     <div class="social"><a href="{LINKEDIN}" target="_blank" rel="noopener" aria-label="LinkedIn">{ICON['linkedin']}</a><a href="{FACEBOOK}" target="_blank" rel="noopener" aria-label="Facebook">{ICON['facebook']}</a></div>
   </div>
   <form class="contact-form" id="contact-form" action="{FORMSPREE}" method="POST" data-err="{E(c['err'])}">
