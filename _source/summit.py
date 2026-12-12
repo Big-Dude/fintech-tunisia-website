@@ -13,7 +13,7 @@ T = {
   "eyebrow": "Save the date · First edition", "h1": "Fintech Tunisia Summit 2027",
   "when": "Thursday 23 September 2027", "where": "Tunis, Les Berges du Lac (venue to be announced)",
   "lead": "The first event dedicated to everyone who moves money in Tunisia: banks, payment institutions, neobanks, wallets, remittance companies, insurers, fintech startups, investors and regulators. One day, one room.",
-  "cta1": "Become a sponsor", "cta2": "Register your interest", "book": "Book a 20-min call",
+  "cta1": "Become a sponsor", "cta2": "Register your interest", "book": "Sponsors: book a 20-min call",
   "facts": [("1 day", "keynotes, panels, pitches and awards"), ("400", "decision makers expected"), ("40+", "speakers"), ("3 languages", "French, Arabic and English")],
   "who_h": "Who should attend", "who": ["Banks and digital banking teams", "Payment institutions and e-wallets", "Neobanks and fintech startups", "Money transfer and remittance companies", "Insurers and insurtechs", "Telecom operators", "Investors and VCs", "Regulators and public bodies", "Tunisians abroad working in finance"],
   "themes_h": "Programme themes", "themes_lead": "The draft programme, to be confirmed with speakers.",
@@ -27,7 +27,7 @@ T = {
   "name": "Full name", "email": "Email", "company": "Company", "role": "I am interested in", "choose": "Choose…",
   "roles": [("sponsor", "Sponsoring"), ("speaker", "Speaking"), ("startup", "Startup pitch or booth"), ("attend", "Attending"), ("media", "Media partnership"), ("other", "Something else")],
   "message": "Message (optional)", "verify": "Quick check: what is", "verify_ph": "Your answer", "verify_err": "That answer is not right, please try again.",
-  "send": "Send", "ok": "Thank you, we have received your details and will get back to you. Want to talk sooner? Book a 20-minute call below.", "err": "Something went wrong, please try again.",
+  "send": "Send", "ok": "Thank you, we have received your details and will get back to you.", "err": "Something went wrong, please try again.",
   "faq_h": "Questions", "faq": [("When is the Fintech Tunisia Summit 2027?", "Thursday 23 September 2027, in Tunis (Les Berges du Lac). The exact venue will be announced on this page."), ("Who organises it?", "Fintech Tunisia, the independent trilingual media covering fintech, payments and banking in Tunisia."), ("How can my company sponsor?", "Fill in the form above and choose Sponsoring, or write to hello@fintechtunisia.com. We will send the sponsorship deck."), ("Will tickets be sold?", "Yes. Ticket sales will open in spring 2027, with early-bird prices and free passes for regulators, press and selected guests.")],
  },
  "fr": {
@@ -36,7 +36,7 @@ T = {
   "eyebrow": "Save the date · Première édition", "h1": "Fintech Tunisia Summit 2027",
   "when": "Jeudi 23 septembre 2027", "where": "Tunis, Les Berges du Lac (lieu à confirmer)",
   "lead": "Le premier événement dédié à tous ceux qui font circuler l'argent en Tunisie : banques, établissements de paiement, néobanques, portefeuilles mobiles, sociétés de transfert, assureurs, startups fintech, investisseurs et régulateurs. Une journée, une salle.",
-  "cta1": "Devenir sponsor", "cta2": "Manifester votre intérêt", "book": "Réserver un appel de 20 min",
+  "cta1": "Devenir sponsor", "cta2": "Manifester votre intérêt", "book": "Sponsors : réservez un appel de 20 min",
   "facts": [("1 journée", "keynotes, panels, pitchs et awards"), ("400", "décideurs attendus"), ("40+", "intervenants"), ("3 langues", "français, arabe et anglais")],
   "who_h": "Pour qui", "who": ["Banques et équipes digitales", "Établissements de paiement et wallets", "Néobanques et startups fintech", "Sociétés de transfert d'argent", "Assureurs et insurtechs", "Opérateurs télécoms", "Investisseurs et fonds", "Régulateurs et institutions publiques", "Tunisiens de l'étranger dans la finance"],
   "themes_h": "Thèmes du programme", "themes_lead": "Programme provisoire, à confirmer avec les intervenants.",
@@ -50,7 +50,7 @@ T = {
   "name": "Nom complet", "email": "E-mail", "company": "Entreprise", "role": "Je suis intéressé(e) par", "choose": "Choisir…",
   "roles": [("sponsor", "Le sponsoring"), ("speaker", "Une intervention"), ("startup", "Un pitch ou un stand startup"), ("attend", "La participation"), ("media", "Un partenariat média"), ("other", "Autre chose")],
   "message": "Message (facultatif)", "verify": "Vérification : combien font", "verify_ph": "Votre réponse", "verify_err": "Réponse incorrecte, merci de réessayer.",
-  "send": "Envoyer", "ok": "Merci, nous avons bien reçu vos coordonnées et reviendrons vers vous. Envie d'en parler plus tôt ? Réservez un appel de 20 minutes ci-dessous.", "err": "Une erreur est survenue, merci de réessayer.",
+  "send": "Envoyer", "ok": "Merci, nous avons bien reçu vos coordonnées et reviendrons vers vous.", "err": "Une erreur est survenue, merci de réessayer.",
   "faq_h": "Questions", "faq": [("Quand a lieu le Fintech Tunisia Summit 2027 ?", "Le jeudi 23 septembre 2027 à Tunis (Les Berges du Lac). Le lieu exact sera annoncé sur cette page."), ("Qui l'organise ?", "Fintech Tunisia, le média indépendant et trilingue consacré à la fintech, aux paiements et à la banque en Tunisie."), ("Comment sponsoriser l'événement ?", "Remplissez le formulaire ci-dessus en choisissant « Le sponsoring » ou écrivez à hello@fintechtunisia.com. Nous vous enverrons le dossier de sponsoring."), ("Y aura-t-il une billetterie ?", "Oui. La billetterie ouvrira au printemps 2027, avec des tarifs early bird et des invitations pour les régulateurs, la presse et des invités.")],
  },
  "ar": {
@@ -59,7 +59,7 @@ T = {
   "eyebrow": "احجز الموعد · الدورة الأولى", "h1": "قمة Fintech Tunisia 2027",
   "when": "الخميس 23 سبتمبر 2027", "where": "تونس، ضفاف البحيرة (يُعلن عن المكان لاحقًا)",
   "lead": "أول حدث مخصص لكل من يحرّك المال في تونس: البنوك، ومؤسسات الدفع، والبنوك الرقمية، والمحافظ الإلكترونية، وشركات تحويل الأموال، وشركات التأمين، والمؤسسات الناشئة في التكنولوجيا المالية، والمستثمرين والجهات التنظيمية. يوم واحد، في قاعة واحدة.",
-  "cta1": "كن راعيًا", "cta2": "سجّل اهتمامك", "book": "احجز مكالمة لمدة 20 دقيقة",
+  "cta1": "كن راعيًا", "cta2": "سجّل اهتمامك", "book": "للرعاة: احجز مكالمة لمدة 20 دقيقة",
   "facts": [("يوم واحد", "كلمات رئيسية وجلسات حوارية وعروض وجوائز"), ("400", "صانع قرار متوقع"), ("+40", "متحدثًا"), ("3 لغات", "العربية والفرنسية والإنجليزية")],
   "who_h": "لمن هذه القمة", "who": ["البنوك وفرقها الرقمية", "مؤسسات الدفع والمحافظ الإلكترونية", "البنوك الرقمية والمؤسسات الناشئة", "شركات تحويل الأموال", "شركات التأمين والتأمين الرقمي", "مشغلو الاتصالات", "المستثمرون وصناديق رأس المال المخاطر", "الجهات التنظيمية والهيئات العمومية", "التونسيون بالخارج العاملون في المالية"],
   "themes_h": "محاور البرنامج", "themes_lead": "برنامج أولي، يُؤكَّد مع المتحدثين.",
@@ -73,7 +73,7 @@ T = {
   "name": "الاسم الكامل", "email": "البريد الإلكتروني", "company": "الشركة", "role": "أنا مهتم بـ", "choose": "اختر…",
   "roles": [("sponsor", "الرعاية"), ("speaker", "المشاركة كمتحدث"), ("startup", "عرض أو جناح مؤسسة ناشئة"), ("attend", "الحضور"), ("media", "شراكة إعلامية"), ("other", "أمر آخر")],
   "message": "رسالة (اختياري)", "verify": "تحقق سريع: كم يساوي", "verify_ph": "إجابتك", "verify_err": "الإجابة غير صحيحة، يُرجى المحاولة مجددًا.",
-  "send": "إرسال", "ok": "شكرًا، تلقّينا بياناتك وسنعود إليك قريبًا. هل تريد التحدث أسرع؟ احجز مكالمة لمدة 20 دقيقة أدناه.", "err": "حدث خطأ، يُرجى المحاولة مجددًا.",
+  "send": "إرسال", "ok": "شكرًا، تلقّينا بياناتك وسنعود إليك قريبًا.", "err": "حدث خطأ، يُرجى المحاولة مجددًا.",
   "faq_h": "أسئلة", "faq": [("متى تنعقد قمة Fintech Tunisia 2027؟", "يوم الخميس 23 سبتمبر 2027 في تونس (ضفاف البحيرة). يُعلن عن المكان بالتحديد في هذه الصفحة."), ("من ينظّم القمة؟", "Fintech Tunisia، الوسيلة الإعلامية المستقلة والثلاثية اللغة المتخصصة في التكنولوجيا المالية والدفع والبنوك في تونس."), ("كيف ترعى شركتي القمة؟", "املأ الاستمارة أعلاه واختر «الرعاية»، أو راسلنا على hello@fintechtunisia.com، وسنرسل إليك ملف الرعاية."), ("هل ستُباع تذاكر؟", "نعم. تُفتح التذاكر في ربيع 2027، بأسعار تفضيلية مبكرة ودعوات مجانية للجهات التنظيمية والصحافة وضيوف مختارين.")],
  },
 }
@@ -117,7 +117,7 @@ def _page(B, L):
   <h1>{E(t['h1'])}</h1>
   <p class="sm-when"><b>{E(t['when'])}</b><span>{E(t['where'])}</span></p>
   <p class="sm-lead">{E(t['lead'])}</p>
-  <div class="sm-ctas"><a class="btn btn-primary" href="#interest" data-role="sponsor">{E(t['cta1'])}</a><a class="btn sm-ghost" href="{BOOK}" target="_blank" rel="noopener" data-goatcounter-click="book-call-hero">{E(t['book'])}</a></div>
+  <div class="sm-ctas"><a class="btn btn-primary" href="#interest" data-role="sponsor">{E(t['cta1'])}</a><a class="btn sm-ghost" href="#interest">{E(t['cta2'])}</a></div>
   <div class="sm-facts">{facts}</div>
   <div class="sm-video"><video src="{page.rel(f'assets/video/summit-2027-{L}.mp4')}" poster="{page.rel(f'assets/video/summit-2027-{L}.jpg')}" autoplay muted loop playsinline preload="metadata" aria-label="{E(t['h1'])}, {E(t['when'])}" width="1280" height="720"></video></div>
 </div></section>
@@ -155,7 +155,7 @@ def _page(B, L):
     <div class="field"><label for="cf-captcha">{E(t['verify'])} <span id="captcha-q">3 + 4</span> ?</label><input id="cf-captcha" type="text" inputmode="numeric" autocomplete="off" placeholder="{E(t['verify_ph'])}" required></div>
     <p class="form-err" id="captcha-error" hidden>{E(t['verify_err'])}</p>
     <button type="submit" class="btn btn-primary btn-block">{E(t['send'])}</button>
-    <p class="form-ok" role="status">{E(t['ok'])}<br><a class="btn btn-primary" style="margin-top:12px" href="{BOOK}" target="_blank" rel="noopener" data-goatcounter-click="book-call-form">{E(t['book'])}</a></p>
+    <p class="form-ok" role="status">{E(t['ok'])}</p>
   </form></div>
 </div></section>
 <script>(function(){{var v=document.querySelector('.sm-video video');if(v&&window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches){{v.removeAttribute('autoplay');v.pause();v.controls=true;}}}})();document.querySelectorAll('[data-role]').forEach(function(a){{a.addEventListener('click',function(){{var s=document.getElementById('cf-subject');if(s)s.value=a.getAttribute('data-role');}});}});</script>"""
