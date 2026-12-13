@@ -111,7 +111,7 @@ def _page(B, L):
     roles = "".join(f'<option value="{v}">{E(lbl)}</option>' for v, lbl in t["roles"])
     faqs = "".join(f'<details class="faq-item"><summary>{E(q)}</summary><p>{E(a)}</p></details>' for q, a in t["faq"])
     h += f"""
-<section class="sm-hero"><div class="wrap">
+<section class="sm-hero fxhost"><canvas class="fxbg" data-anim="globe" data-tone="dark" aria-hidden="true"></canvas><div class="wrap">
   {B.crumbs_html(page, crumbs)}
   <span class="sm-eyebrow">{E(t['eyebrow'])}</span>
   <h1>{E(t['h1'])}</h1>

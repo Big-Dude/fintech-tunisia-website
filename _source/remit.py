@@ -295,7 +295,7 @@ def _build(B, L):
     rel = "".join(B.card(page, L, p) for p in rel_posts)
     faqs = "".join(f'<details class="faq-item"><summary>{E(q)}</summary><p>{E(a)}</p></details>' for q, a in fq)
     h += f"""
-<section class="page-head remit-head"><div class="wrap">
+<section class="page-head remit-head fxhost"><canvas class="fxbg" data-anim="flow" aria-hidden="true"></canvas><div class="wrap">
   {B.crumbs_html(page, crumbs)}
   <span class="eyebrow">{r['eyebrow']}</span>
   <h1>{E(r['h1'])}</h1>

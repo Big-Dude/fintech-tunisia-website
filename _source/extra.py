@@ -170,7 +170,7 @@ def build_directory(B, L):
         f'<button class="chip" data-filter="{k}">{DIR_CAT[L][k]} <b>{sum(1 for c in companies if c["category"]==k)}</b></button>' for k in cats)
     grid = "".join(company_card(B, page, L, c) for c in companies)
     h += f"""
-<section class="page-head"><div class="wrap">
+<section class="page-head fxhost"><canvas class="fxbg" data-anim="constellation" aria-hidden="true"></canvas><div class="wrap">
   {B.crumbs_html(page, crumbs)}
   <h1>{E(x['dir_h1'])}</h1><p class="lead">{E(x['dir_lead'])}</p>
   <div class="tools"><label class="search">{B.ICON['search']}<span class="sr">{x['dir_search']}</span><input type="search" id="co-search" placeholder="{x['dir_search']}" autocomplete="off"></label></div>
@@ -302,7 +302,7 @@ def build_tracker(B, L):
 </li>"""
     pending_n = sum(1 for e in REG if REG_GROUP[e["status"]] == "pending")
     h += f"""
-<section class="page-head"><div class="wrap">
+<section class="page-head fxhost"><canvas class="fxbg" data-anim="grid" aria-hidden="true"></canvas><div class="wrap">
   {B.crumbs_html(page, crumbs)}
   <h1>{E(x['reg_h1'])}</h1><p class="lead">{E(x['reg_lead'])}</p>
   <div class="reg-summary"><div><b>{len(REG)}</b><span>{x['texts']}</span></div><div><b>{groups[1][2]}</b><span>{REG_STATUS[L]['in_force']}</span></div><div><b>{pending_n}</b><span>{x['pending']}</span></div><div class="upd"><b>{B.fdate(TRACKER['updated'], L)}</b><span>{x['last_update']}</span></div></div>

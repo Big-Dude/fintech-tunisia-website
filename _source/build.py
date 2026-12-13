@@ -290,7 +290,7 @@ def header(page, L, active, alts):
 def newsletter(page, L):
     t = T[L]
     return f"""
-<section class="newsletter">
+<section class="newsletter fxhost"><canvas class="fxbg" data-anim="drift" data-tone="light" aria-hidden="true"></canvas>
   <div class="wrap nl-inner">
     <div><h2>{t['nl_title']}</h2><p>{t['nl_text']}</p></div>
     <form class="nl-form js-ajax-form" action="{FORMSPREE}" method="POST" data-err="{E(CONTACT[L]['err'])}">
@@ -346,7 +346,7 @@ def footer(page, L):
     <div class="foot-bottom"><span>&copy; 2026 {SITE_NAME}. {t['rights']}</span><span>{t['footer_note']}</span></div>
   </div>
 </footer>
-<script src="{page.rel('assets/site.js')}" defer></script>
+<script src="{page.rel('assets/site.js')}" defer></script><script src="{page.rel('assets/fx-bg.js')}" defer></script>
 </body>
 </html>"""
 
@@ -622,7 +622,7 @@ def build_home(L):
     start = "".join(f'<li><a href="{page.rel(path_of(L,"post",s))}"><span class="num">{i+1:02d}</span><span><strong>{E(POST[s][L]["title"])}</strong><em>{E(POST[s][L]["excerpt"])}</em></span></a></li>' for i, s in enumerate(START_HERE) if s in POST)
     afr = "".join(card(page, L, p) for p in [p for p in posts if p["category"] == "africa"][:3])
     h += f"""
-<section class="home-hero"><div class="wrap hero-grid">
+<section class="home-hero fxhost"><canvas class="fxbg" data-anim="network" aria-hidden="true"></canvas><div class="wrap hero-grid">
   <div class="hero-copy">
     {HA.svg(SITE_NAME)}
     <span class="eyebrow">{c['eyebrow']}</span>
@@ -771,7 +771,7 @@ def build_feed(L):
 
 def build_assets():
     os.makedirs(os.path.join(OUT, "assets", "covers"), exist_ok=True)
-    for name in ("site.css", "site.js", "favicon.svg", "logo.png", "logo.svg", "rtl.css", "remit.js", "fx.js"):
+    for name in ("site.css", "site.js", "favicon.svg", "logo.png", "logo.svg", "rtl.css", "remit.js", "fx.js", "fx-bg.js"):
         shutil.copy(os.path.join(HERE, "static", name), os.path.join(OUT, "assets", name))
     shutil.copytree(os.path.join(HERE, "static", "fonts"), os.path.join(OUT, "assets", "fonts"), dirs_exist_ok=True)
     for p in posts:
