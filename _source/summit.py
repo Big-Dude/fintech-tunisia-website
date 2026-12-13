@@ -1,4 +1,5 @@
 """Fintech Tunisia Summit 2027 page (EN/FR/AR): save the date, programme themes, sponsorship tiers, interest form."""
+from i18n import turnstile
 import html
 E = html.escape
 
@@ -154,6 +155,7 @@ def _page(B, L):
     <div class="field"><label for="cf-message">{E(t['message'])}</label><textarea id="cf-message" name="message" rows="4"></textarea></div>
     <div class="field"><label for="cf-captcha">{E(t['verify'])} <span id="captcha-q">3 + 4</span> ?</label><input id="cf-captcha" type="text" inputmode="numeric" autocomplete="off" placeholder="{E(t['verify_ph'])}" required></div>
     <p class="form-err" id="captcha-error" hidden>{E(t['verify_err'])}</p>
+    {turnstile(L)}
     <button type="submit" class="btn btn-primary btn-block">{E(t['send'])}</button>
     <p class="form-ok" role="status">{E(t['ok'])}</p>
   </form></div>

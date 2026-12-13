@@ -3,6 +3,15 @@
 SITE = "https://fintechtunisia.com"
 SITE_NAME = "Fintech Tunisia"
 FORMSPREE = "https://formspree.io/f/mgawnpjn"
+# Cloudflare Turnstile site key (public). Empty = widget off; math check + honeypot still apply.
+TURNSTILE_SITEKEY = ""
+
+
+def turnstile(L):
+    if not TURNSTILE_SITEKEY:
+        return ""
+    return (f'<div class="cf-turnstile" data-sitekey="{TURNSTILE_SITEKEY}" data-language="{L}" '
+            f'data-appearance="interaction-only" data-size="flexible"></div>')
 EMAIL = "hello@fintechtunisia.com"
 LINKEDIN = "https://www.linkedin.com/company/fintechtunisia/"
 FACEBOOK = "https://www.facebook.com/FintechTunisia/"

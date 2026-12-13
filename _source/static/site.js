@@ -80,7 +80,11 @@
   function send(form) {
     return fetch(form.action, { method: "POST", body: new FormData(form), headers: { Accept: "application/json" } })
       .then(function (r) { if (r.ok) form.classList.add("submitted"); else throw new Error(); })
-      .catch(function () { alert(form.getAttribute("data-err") || "Something went wrong — please try again."); });
+      .catch(function () { alert(form.getAttribute("data-err") || "Something went wrong — please try again."); })
+      .then(function () {
+        var w = form.querySelector(".cf-turnstile");
+        if (w && window.turnstile) { try { window.turnstile.reset(w); } catch (x) {} }
+      });
   }
 
   // Newsletter forms

@@ -299,6 +299,7 @@ def newsletter(page, L):
       <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
       <label class="sr" for="nl-{page.depth}">{CONTACT[L]['email']}</label>
       <input id="nl-{page.depth}" type="email" name="email" placeholder="{t['nl_ph']}" required>
+      {turnstile(L)}
       <button class="btn btn-primary" type="submit">{t['nl_btn']}</button>
       <p class="form-ok" role="status">{t['nl_ok']}</p>
     </form>
@@ -346,7 +347,7 @@ def footer(page, L):
     <div class="foot-bottom"><span>&copy; 2026 {SITE_NAME}. {t['rights']}</span><span>{t['footer_note']}</span></div>
   </div>
 </footer>
-<script src="{page.rel('assets/site.js')}" defer></script><script src="{page.rel('assets/fx-bg.js')}" defer></script>
+<script src="{page.rel('assets/site.js')}" defer></script><script src="{page.rel('assets/fx-bg.js')}" defer></script>{'<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>' if TURNSTILE_SITEKEY else ''}
 </body>
 </html>"""
 
@@ -707,6 +708,7 @@ def build_contact(L):
     <div class="field"><label for="cf-message">{c['message']}</label><textarea id="cf-message" name="message" rows="6" placeholder="{c['msg_ph']}" required></textarea></div>
     <div class="field"><label for="cf-captcha">{c['verify']} <span id="captcha-q">3 + 4</span> ?</label><input id="cf-captcha" type="text" inputmode="numeric" autocomplete="off" placeholder="{c['verify_ph']}" required></div>
     <p class="form-err" id="captcha-error" hidden>{c['verify_err']}</p>
+    {turnstile(L)}
     <button type="submit" class="btn btn-primary btn-block">{c['send']}</button>
     <p class="form-ok" role="status">{c['ok']}</p>
   </form>
