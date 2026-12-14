@@ -79,8 +79,17 @@
 
   function send(form) {
     return fetch(form.action, { method: "POST", body: new FormData(form), headers: { Accept: "application/json" } })
-      .then(function (r) { if (r.ok) form.classList.add("submitted"); else throw new Error(); })
-      .catch(function () { alert(form.getAttribute("data-err") || "Something went wrong — please try again."); })
+      .then(function (r) {
+        if (r.ok) { form.classList.add("submitted"); return; }
+        return r.json().catch(function () { return {}; }).then(function (j) {
+          var m = j && (j.error || (j.errors && j.errors[0] && j.errors[0].message));
+          var e = new Error(m || ("HTTP " + r.status)); throw e;
+        });
+      })
+      .catch(function (e) {
+        try { if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: "form-error/" + String(e && e.message || "network").slice(0, 80), title: "Form error", event: true }); } catch (x) {}
+        alert((form.getAttribute("data-err") || "Something went wrong — please try again.") + "\n\nhello@fintechtunisia.com" + (e && e.message ? "\n(" + e.message + ")" : ""));
+      })
       .then(function () {
         var w = form.querySelector(".cf-turnstile");
         if (w && window.turnstile) { try { window.turnstile.reset(w); } catch (x) {} }
