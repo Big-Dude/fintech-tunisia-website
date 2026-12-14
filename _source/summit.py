@@ -5,7 +5,7 @@ E = html.escape
 
 DATE_ISO = "2027-09-23"
 BOOK = "https://calendar.app.google/ZV2EjQq7Xezqn1Nw7"
-TIERS = [("title", 60000, 18000, 1), ("platinum", 35000, 10500, 2), ("gold", 20000, 6000, 4), ("silver", 10000, 3000, 6), ("startup", 2500, 750, 10)]
+TIERS = [("title", 65000, 19500, 1), ("platinum", 35000, 10500, 2), ("gold", 25000, 7500, 4), ("silver", 12000, 3600, 6), ("startup", 5000, 1500, 10)]
 
 T = {
  "en": {
