@@ -88,6 +88,13 @@
       })
       .catch(function (e) {
         try { if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: "form-error/" + String(e && e.message || "network").slice(0, 80), title: "Form error", event: true }); } catch (x) {}
+        // Fallback: a normal (non-AJAX) submit. Formspree then shows its own
+        // check page (reCAPTCHA) and confirmation, which works even when the
+        // AJAX request is refused.
+        if (!form.getAttribute("data-native")) {
+          form.setAttribute("data-native", "1");
+          try { HTMLFormElement.prototype.submit.call(form); return; } catch (x) {}
+        }
         alert((form.getAttribute("data-err") || "Something went wrong — please try again.") + "\n\nhello@fintechtunisia.com" + (e && e.message ? "\n(" + e.message + ")" : ""));
       })
       .then(function () {
