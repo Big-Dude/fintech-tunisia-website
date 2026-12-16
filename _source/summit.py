@@ -10,7 +10,7 @@ TIERS = [("title", 65000, 19500, 1), ("platinum", 35000, 10500, 2), ("gold", 250
 T = {
  "en": {
   "nav": "Summit", "title": "Fintech Tunisia Summit 2027 | 23 September, Tunis",
-  "desc": "Fintech Tunisia Summit 2027: one day for banks, payment institutions, neobanks, remittance players, insurtechs, startups and regulators. Thursday 23 September 2027, Tunis.",
+  "desc": "Fintech Tunisia Summit 2027: one day for banks, payment institutions, neobanks, remittance players, startups and regulators. Thursday 23 September 2027, Tunis.",
   "eyebrow": "Save the date · First edition", "h1": "Fintech Tunisia Summit 2027",
   "when": "Thursday 23 September 2027", "where": "Tunis, Les Berges du Lac (venue to be announced)",
   "lead": "The first event dedicated to everyone who moves money in Tunisia: banks, payment institutions, neobanks, wallets, remittance companies, insurers, fintech startups, investors and regulators. One day, one room.",
@@ -33,7 +33,7 @@ T = {
  },
  "fr": {
   "nav": "Summit", "title": "Fintech Tunisia Summit 2027 | 23 septembre, Tunis",
-  "desc": "Fintech Tunisia Summit 2027 : une journée pour les banques, établissements de paiement, néobanques, acteurs du transfert d'argent, insurtechs, startups et régulateurs. Jeudi 23 septembre 2027, Tunis.",
+  "desc": "Fintech Tunisia Summit 2027 : une journée pour les banques, fintechs, néobanques, acteurs du transfert d'argent, startups et régulateurs. Jeudi 23 septembre 2027, Tunis.",
   "eyebrow": "Save the date · Première édition", "h1": "Fintech Tunisia Summit 2027",
   "when": "Jeudi 23 septembre 2027", "where": "Tunis, Les Berges du Lac (lieu à confirmer)",
   "lead": "Le premier événement dédié à tous ceux qui font circuler l'argent en Tunisie : banques, établissements de paiement, néobanques, portefeuilles mobiles, sociétés de transfert, assureurs, startups fintech, investisseurs et régulateurs. Une journée, une salle.",
@@ -56,7 +56,7 @@ T = {
  },
  "ar": {
   "nav": "القمة", "title": "قمة Fintech Tunisia 2027 | 23 سبتمبر، تونس",
-  "desc": "قمة Fintech Tunisia 2027: يوم واحد للبنوك ومؤسسات الدفع والبنوك الرقمية وشركات تحويل الأموال وشركات التأمين الرقمي والمؤسسات الناشئة والجهات التنظيمية. الخميس 23 سبتمبر 2027، تونس.",
+  "desc": "قمة Fintech Tunisia 2027: يوم واحد للبنوك ومؤسسات الدفع وشركات تحويل الأموال والمؤسسات الناشئة والجهات التنظيمية. الخميس 23 سبتمبر 2027، تونس.",
   "eyebrow": "احجز الموعد · الدورة الأولى", "h1": "قمة Fintech Tunisia 2027",
   "when": "الخميس 23 سبتمبر 2027", "where": "تونس، ضفاف البحيرة (يُعلن عن المكان لاحقًا)",
   "lead": "أول حدث مخصص لكل من يحرّك المال في تونس: البنوك، ومؤسسات الدفع، والبنوك الرقمية، والمحافظ الإلكترونية، وشركات تحويل الأموال، وشركات التأمين، والمؤسسات الناشئة في التكنولوجيا المالية، والمستثمرين والجهات التنظيمية. يوم واحد، في قاعة واحدة.",
