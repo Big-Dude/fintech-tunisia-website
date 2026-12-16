@@ -1,0 +1,75 @@
+{
+  "slug": "paypos",
+  "name": "PayPos",
+  "also_known_as": [
+    "PayPos Tunisie",
+    "STE PAYPOS TUNISIE"
+  ],
+  "category": "payments",
+  "website": "https://www.paypos.tn",
+  "founded": 2014,
+  "hq": "Sousse",
+  "status": "active",
+  "status_note": "Registered in September 2014 according to the national business register (RNE) and the company's website; the company's own submission to us gave 2018.",
+  "licences": [],
+  "funding": [],
+  "people": [
+    {
+      "name": "Yosra Amira",
+      "role": "Chair & CEO (PDG)",
+      "source_url": "https://www.registre-entreprises.tn/"
+    },
+    {
+      "name": "Amine Idoudi",
+      "role": "Sales & Marketing Director",
+      "source_url": "https://www.paypos.tn/"
+    }
+  ],
+  "en": {
+    "tagline": "Payment terminals, self-service kiosks, top-ups and a bill-payment API for businesses",
+    "description": "PayPos is a Tunisian payments technology company, registered as STE PAYPOS TUNISIE, a public limited company (SA) headquartered in Sousse. According to the national business register, it began trading in September 2014; the company also has an office in Tunis (El Manar 2). PayPos designs and integrates electronic payment solutions for telecom operators, banks, payment institutions, insurers, billers and merchants, across payment terminals, ATMs, self-service kiosks, mobile and web. It builds its own self-service kiosks and payment kiosks in-house, provides maintenance and remote monitoring, and runs PayPos Services Aggregator, an API platform for bill payments and services. Its other products include e-vouchers and mobile top-ups, a private-label wallet and gift cards, as well as interactive digital kiosks, virtual counters and remote video assistance. The company says it works to EMV, PCI-DSS and 3D Secure standards. Its website lists more than 40 corporate clients, with logos including Orange, Ooredoo, Tunisie Telecom, La Poste Tunisienne, Amen Bank and SNCFT. PayPos is not a licensed payment institution, and it reports no public fundraising.",
+    "products": [
+      "Self-service and payment kiosks",
+      "Payment terminals",
+      "PayPos Services Aggregator (bill and service payment API)",
+      "E-vouchers and mobile top-ups",
+      "Private-label wallet and gift cards",
+      "Interactive digital kiosks, virtual counters and video assistance"
+    ]
+  },
+  "fr": {
+    "tagline": "Terminaux de paiement, bornes libre-service, recharges et API de paiement de factures",
+    "description": "PayPos est une entreprise tunisienne de technologies de paiement, immatriculée sous le nom STE PAYPOS TUNISIE, société anonyme (SA) dont le siège est à Sousse. Selon le Registre national des entreprises, elle a démarré son activité en septembre 2014 ; elle dispose aussi d'un bureau à Tunis (El Manar 2). PayPos conçoit et intègre des solutions de paiement électronique pour les opérateurs télécoms, banques, établissements de paiement, assureurs, facturiers et commerçants, sur terminaux de paiement, distributeurs, bornes libre-service, mobile et web. Elle fabrique ses propres bornes en interne, en assure la maintenance et la supervision à distance, et exploite PayPos Services Aggregator, une plateforme d'API pour le paiement de factures et de services. Ses autres produits comprennent les e-vouchers et recharges mobiles, un wallet privatif et des cartes cadeaux, ainsi que des bornes digitales interactives, des guichets virtuels et l'assistance à distance par visioconférence. L'entreprise indique travailler selon les normes EMV, PCI-DSS et 3D Secure. Son site affiche plus de 40 grands comptes, avec notamment les logos d'Orange, Ooredoo, Tunisie Telecom, La Poste Tunisienne, Amen Bank et la SNCFT. PayPos n'est pas un établissement de paiement agréé et ne fait état d'aucune levée de fonds publique.",
+    "products": [
+      "Bornes libre-service et bornes de paiement",
+      "Terminaux de paiement",
+      "PayPos Services Aggregator (API de paiement de factures et services)",
+      "E-vouchers et recharges mobiles",
+      "Wallet privatif et cartes cadeaux",
+      "Bornes digitales interactives, guichets virtuels et visio-assistance"
+    ]
+  },
+  "related_articles": [
+    "ecommerce-payments-tunisia",
+    "tunisia-fintech-ecosystem-map",
+    "la-poste-tunisienne-e-dinar-d17"
+  ],
+  "sources": [
+    {
+      "title": "PayPos – Solutions de paiement et bornes libre-service",
+      "publisher": "PayPos",
+      "url": "https://www.paypos.tn/"
+    },
+    {
+      "title": "À propos de PayPos",
+      "publisher": "PayPos",
+      "url": "https://www.paypos.tn/a-propos.html"
+    },
+    {
+      "title": "Registre national des entreprises – STE PAYPOS TUNISIE (identifiant unique 1365678A)",
+      "publisher": "RNE",
+      "url": "https://www.registre-entreprises.tn/"
+    }
+  ],
+  "last_verified": "2026-12-16"
+}

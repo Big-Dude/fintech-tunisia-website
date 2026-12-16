@@ -268,7 +268,7 @@ def head(page, L, title, desc, canonical_path, alt_paths, og_image, og_type="web
 
 def header(page, L, active, alts):
     t = T[L]
-    links = [("articles", path_of(L, "blog")), ("remit", path_of(L, "remit")), ("summit", path_of(L, "summit")), ("directory", path_of(L, "directory")), ("tracker", path_of(L, "tracker")),
+    links = [("articles", path_of(L, "blog")), ("summit", path_of(L, "summit")), ("directory", path_of(L, "directory")), ("tracker", path_of(L, "tracker")),
              ("programs", path_of(L, "programs")), ("about", path_of(L, "about")), ("contact", path_of(L, "contact"))]
     lab = lambda k: NAV[L].get(k) or t.get(k) or CAT[L][k]
     nav = "".join(f'<a href="{page.rel(p)}"{AC if k==active else ""}>{E(lab(k))}</a>' for k, p in links)
