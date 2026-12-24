@@ -266,6 +266,13 @@ def head(page, L, title, desc, canonical_path, alt_paths, og_image, og_type="web
 <a class="skip" href="#main">{ {'en': 'Skip to content', 'fr': 'Aller au contenu', 'ar': 'انتقل إلى المحتوى'}[L] }</a>"""
 
 
+SUMMIT_FLAG = {
+    "en": ("Coming soon", "Fintech Tunisia Summit 2027 · 23 Sept., Tunis"),
+    "fr": ("Bientôt", "Fintech Tunisia Summit 2027 · 23 sept., Tunis"),
+    "ar": ("قريبًا", "قمة <bdi dir=\"ltr\">Fintech Tunisia 2027</bdi>، يوم 23 سبتمبر بتونس"),
+}
+
+
 def header(page, L, active, alts):
     t = T[L]
     links = [("articles", path_of(L, "blog")), ("summit", path_of(L, "summit")), ("directory", path_of(L, "directory")), ("tracker", path_of(L, "tracker")),
@@ -626,6 +633,7 @@ def build_home(L):
 <section class="home-hero fxhost"><canvas class="fxbg" data-anim="network" aria-hidden="true"></canvas><div class="wrap hero-grid">
   <div class="hero-copy">
     {HA.svg(SITE_NAME)}
+    <a class="summit-flag" href="{page.rel(path_of(L,'summit'))}" data-goatcounter-click="hero-summit"><span class="sf-dot" aria-hidden="true"></span><span class="sf-soon">{SUMMIT_FLAG[L][0]}</span><span class="sf-txt">{SUMMIT_FLAG[L][1]}</span><span class="sf-arrow" aria-hidden="true">{ICON['arrow']}</span></a>
     <span class="eyebrow">{c['eyebrow']}</span>
     <h1>{c['h1a']} <span>{c['h1b']}</span></h1>
     <p class="lead">{c['lead']}</p>
