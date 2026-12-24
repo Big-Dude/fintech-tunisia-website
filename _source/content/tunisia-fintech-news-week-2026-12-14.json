@@ -1,0 +1,168 @@
+{
+  "slug": "tunisia-fintech-news-week-2026-12-14",
+  "category": "ecosystem",
+  "cover_motif": "network-nodes",
+  "date": "2026-12-24",
+  "stats": [
+    {
+      "value": "41.3M",
+      "label_en": "Proximity card payments, Jan–Sept 2026 (+18.6%)",
+      "label_fr": "Paiements de proximité par carte, janv.–sept. 2026 (+18,6 %)",
+      "source": "BCT via Webmanagercenter, Dec. 2026"
+    },
+    {
+      "value": "45,900",
+      "label_en": "Payment terminals (TPE) in Tunisia",
+      "label_fr": "Terminaux de paiement (TPE) en Tunisie",
+      "source": "BCT via Webmanagercenter, Dec. 2026"
+    },
+    {
+      "value": "TND 29.4bn",
+      "label_en": "Cash in circulation, 15 December 2026",
+      "label_fr": "Billets et monnaies en circulation, 15 décembre 2026",
+      "source": "BCT via La Presse, 17 Dec. 2026"
+    }
+  ],
+  "en": {
+    "title": "Tunisia Fintech News: Week of 14 December 2026",
+    "meta_description": "Tunisia fintech news, 14–20 Dec. 2026: Amen Bank's tap-to-pay app, what the 2027 finance law changes, BCT cash and reserves, Zitouna, Wamda data.",
+    "excerpt": "Amen Bank brings tap-to-pay to merchants' phones, the 2027 finance law sets 0% duty on payment terminals and delays e-invoicing fines, and cash keeps rising.",
+    "keywords": [
+      "Tunisia fintech news December 2026",
+      "Tunisia fintech news",
+      "AMEN Pay'APP SoftPOS",
+      "loi de finances 2027 Tunisie",
+      "e-invoicing Tunisia 2028",
+      "BCT cash in circulation December 2026"
+    ],
+    "tags": [
+      "Weekly roundup",
+      "Payments",
+      "Regulation",
+      "Banking"
+    ],
+    "key_takeaways": [
+      "Amen Bank launched AMEN Pay'APP, a SoftPOS app that turns NFC Android phones into contactless card terminals, in a country with only 45,900 payment terminals.",
+      "The 2027 finance law, published on 11 December, sets 0% customs duty on payment terminals and postpones e-invoicing penalties to 1 January 2028.",
+      "Cash in circulation reached TND 29,355 million on 15 December 2026; reserves covered 88 days of imports.",
+      "BCT Circular 2026-10 on payment institutions takes effect around 25 December 2026."
+    ],
+    "body": "The week of 14 to 20 December 2026 was quiet on deals but busy on the plumbing of payments. A Tunisian bank brought \"tap to pay\" to merchants' phones, the 2027 finance law, published in the Official Journal on 11 December, started to be read for what it changes in the digital economy, and the Central Bank's weekly figures showed cash still climbing. This roundup covers news published from Monday 14 to Sunday 20 December 2026.\n\n## What happened in payments this week?\n\n### Amen Bank turns Android phones into card terminals\n\nAmen Bank's new **AMEN Pay'APP** lets a merchant accept contactless national and international cards on an NFC-enabled Android phone, with no separate payment terminal. The bank launched the app on 11 December, according to [Tuniscope](https://www.tuniscope.com/article/446604/banque/business/amen-bank-lance-amen-pay-app-le-smartphone-devient-un-terminal-de-paiement-583110), and [Webmanagercenter](https://www.webmanagercenter.com/2026/12/16/579431/innovation-bancaire-amen-bank-transforme-le-smartphone-en-terminal-de-paiement/) detailed it on 16 December: it targets shopkeepers, artisans, freelancers, delivery workers and itinerant traders, who download the app from Google Play and activate a merchant account with the bank. It can cancel operations, send receipts by SMS and show a transaction history.\n\nThe context explains the push. Citing the BCT, Webmanagercenter says Tunisia recorded **41.3 million proximity card payments** in the first nine months of 2026 (+18.6% year on year) worth TND 5.144 billion, but the whole country has only **45,900 payment terminals**. Turning phones into terminals (\"SoftPOS\") is the cheapest way to add acceptance points. See our guides to [mobile payment apps](post:mobile-payment-apps-tunisia) and [e-commerce payments](post:ecommerce-payments-tunisia).\n\n## What does the 2027 finance law change for fintech?\n\n### Payment terminals at 0% duty, e-invoicing sanctions pushed to 2028\n\nThe 2027 finance law (Law No. 2026-22) was adopted by parliament on 4 and 6 December and published in the Official Journal on 11 December, according to [e-tafakna](https://e-tafakna.com/fr/blog/loi-de-finances-2027-tunisie-ce-que-larp-et-le-cnrd-ont-vot%C3%A9) and [TEIF](https://www.teif.tn/blog/ressources-actualites-2/facture-electronique-loi-de-finances-2027-27). On 20 December, [Challenges](https://www.challenges.tn/economie/economie-numerique-tunisienne-ce-que-change-la-lf-2027/) summed up what it means for the digital economy:\n\n- **0% customs duty on payment terminals (TPE)**, and lower duties on network equipment (from 30% to 10%).\n- **Electronic invoicing:** the obligation stays, but penalties for paper invoices now start on **1 January 2028** instead of July 2025. TEIF puts the future fine at TND 100 to 500 per invoice, capped at TND 50,000.\n- **Startups:** TND 10 million for labelled startups. Challenges describes it as interest-free participatory loans, while e-tafakna speaks of equity funding; the implementing texts will settle the form.\n\nOur earlier analysis of the [2027 finance bill](post:tunisia-finance-law-2027-fintech) explains the background, and the [regulation tracker](page:tracker) follows each text.\n\n## What did the BCT's figures show?\n\n### Cash keeps rising, reserves at 88 days\n\nAccording to provisional BCT data reported by [La Presse](https://www.lapresse.tn/2026/12/17/tunisie-les-reserves-en-devises-couvrent-88-jours-dimportation) on 17 December, banknotes and coins in circulation reached **TND 29,355 million on 15 December 2026**, and net foreign-exchange reserves stood at **TND 23,504 million on 16 December, or 88 days of imports**. The money-market rate averaged 6.9% in November. Cash in circulation keeps growing despite the rise of card and wallet payments, a paradox we explain in [Tunisia's cash economy](post:cash-economy-tunisia).\n\n## What happened in banking?\n\n### Zitouna signs a package for doctors\n\n[Banque Zitouna](https://www.ilboursa.com/marches/banque-zitouna-et-le-conseil-national-de-l-ordre-des-medecins-de-tunisie-signent-une-convention-de-partenariat_66443) signed a partnership on 18 December with the National Council of the Order of Physicians. Registered doctors get Islamic financing (murabaha for medical equipment and fit-out, ijara for investment projects), preferential pricing, takaful insurance and a fast-track process. No amounts were given. Zitouna's payment arm is profiled in our [directory](page:co-zitouna-payment), and the wider market in [Islamic fintech in Tunisia](post:islamic-fintech-tunisia).\n\n### Amen Bank named best bank in Tunisia by Global Finance\n\nOn 20 December, [Amen Bank](https://www.webmanagercenter.com/2026/12/20/579675/amen-bank-elue-meilleure-banque-en-tunisie-pour-la-7%e1%b5%89-annee-consecutive/) said it had been named \"Best Bank in Tunisia 2026\" by Global Finance for the seventh year in a row. The article relies on the bank's own statement.\n\n## What about startup funding?\n\n### Tunisia missing from the November MENA tally\n\nWamda's November report, summarised by [La Presse](https://www.lapresse.tn/2026/12/16/express-291/) on 16 December, counted **$681.1 million across 55 deals** in the Middle East and North Africa, up from $40 million in October, with Saudi Arabia taking about 79% and debt 67% of the total. Tunisia does not appear in the report; La Presse notes this does not mean no Tunisian startup raised money. For the longer trend, see [startup funding in Tunisia](post:tunisia-startup-funding-trends).\n\n## What to watch next week\n\n- **Circular 2026-10 takes effect.** The BCT's new rulebook for payment institutions, published on 25 September, applies three months after publication, around **25 December 2026** ([African Manager](https://africanmanager.com/contre-le-cash-la-bct-releve-les-retraits-en-especes/)). Wallet balances rise to TND 1,500, 5,000 and 20,000 by account level. See [payment institutions in Tunisia](post:payment-institutions-tunisia).\n- **Banks' reserve requirement.** December is the first month in which banks must hold 3% of sight deposits at the BCT instead of 1%, about TND 737 million more according to [Challenges](https://www.challenges.tn/economie/bct-le-gouverneur-exhorte-les-banques-a-financer-l-economie-reelle-2/).\n- **More SoftPOS.** On 21 December, just after this period, ATB announced ATB TAPPY with WEPAY ([Webmanagercenter](https://www.webmanagercenter.com/2026/12/21/579682/atb-tappy-le-smartphone-devient-un-terminal-de-paiement/)). Expect other banks to follow.",
+    "faq": [
+      {
+        "q": "What were the main Tunisia fintech news in the week of 14 December 2026?",
+        "a": "Amen Bank's AMEN Pay'APP tap-to-pay app for merchants, analysis of the 2027 finance law (0% duty on payment terminals, e-invoicing penalties delayed to 2028), new BCT figures on cash and reserves, a Banque Zitouna offer for doctors, and Wamda's November funding report in which Tunisia does not appear."
+      },
+      {
+        "q": "What is SoftPOS?",
+        "a": "SoftPOS lets a merchant accept contactless card payments on an NFC smartphone instead of a dedicated terminal. Amen Bank's AMEN Pay'APP works on Android phones and accepts national and international cards."
+      },
+      {
+        "q": "When do e-invoicing penalties start in Tunisia?",
+        "a": "Under the 2027 finance law, penalties for paper invoices apply from 1 January 2028. The obligation to issue electronic invoices through the TEIF format and the El Fatoora platform remains."
+      }
+    ]
+  },
+  "fr": {
+    "title": "Actualité fintech en Tunisie : semaine du 14 décembre 2026",
+    "meta_description": "Actualité fintech en Tunisie, 14–20 déc. 2026 : AMEN Pay'APP, ce que change la LF 2027, cash et réserves de la BCT, Zitouna, chiffres Wamda.",
+    "excerpt": "Amen Bank lance le paiement sur smartphone pour les commerçants, la LF 2027 fixe à 0 % les droits sur les TPE et repousse les sanctions e-facture, le cash monte.",
+    "keywords": [
+      "actualité fintech Tunisie décembre 2026",
+      "actualité fintech Tunisie",
+      "AMEN Pay'APP SoftPOS",
+      "loi de finances 2027 Tunisie",
+      "facture électronique 2028",
+      "billets en circulation décembre 2026"
+    ],
+    "tags": [
+      "Revue hebdomadaire",
+      "Paiements",
+      "Réglementation",
+      "Banque"
+    ],
+    "key_takeaways": [
+      "Amen Bank a lancé AMEN Pay'APP, une application SoftPOS qui transforme les téléphones Android NFC en terminaux sans contact, dans un pays qui ne compte que 45 900 TPE.",
+      "La loi de finances 2027, publiée le 11 décembre, fixe à 0 % les droits de douane sur les TPE et repousse au 1er janvier 2028 les sanctions de la facture électronique.",
+      "Les billets et monnaies en circulation ont atteint 29 355 millions de dinars au 15 décembre 2026 ; les réserves couvrent 88 jours d'importation.",
+      "La circulaire 2026-10 de la BCT sur les établissements de paiement entre en vigueur vers le 25 décembre 2026."
+    ],
+    "body": "La semaine du 14 au 20 décembre 2026 a été calme côté levées de fonds, mais riche côté infrastructures de paiement. Une banque tunisienne a apporté le « tap to pay » sur le téléphone des commerçants, la loi de finances 2027, publiée au JORT le 11 décembre, a commencé à être décryptée pour l'économie numérique, et les chiffres hebdomadaires de la Banque centrale montrent un cash toujours en hausse. Cette revue couvre l'actualité publiée du lundi 14 au dimanche 20 décembre 2026.\n\n## Que s'est-il passé dans les paiements cette semaine ?\n\n### Amen Bank transforme les téléphones Android en terminaux de paiement\n\nLa nouvelle application **AMEN Pay'APP** d'Amen Bank permet à un commerçant d'accepter les cartes sans contact nationales et internationales sur un téléphone Android doté du NFC, sans TPE séparé. La banque l'a lancée le 11 décembre, selon [Tuniscope](https://www.tuniscope.com/article/446604/banque/business/amen-bank-lance-amen-pay-app-le-smartphone-devient-un-terminal-de-paiement-583110), et [Webmanagercenter](https://www.webmanagercenter.com/2026/12/16/579431/innovation-bancaire-amen-bank-transforme-le-smartphone-en-terminal-de-paiement/) l'a détaillée le 16 décembre : elle vise les commerçants, artisans, freelances, livreurs et vendeurs ambulants, qui téléchargent l'application sur Google Play et activent un compte marchand auprès de la banque. Elle permet d'annuler des opérations, d'envoyer les reçus par SMS et de suivre l'historique des transactions.\n\nLe contexte explique l'intérêt. Citant la BCT, Webmanagercenter indique **41,3 millions de paiements de proximité par carte** sur les neuf premiers mois de 2026 (+18,6 % sur un an), pour 5,144 milliards de dinars, alors que le pays ne compte que **45 900 TPE**. Transformer les téléphones en terminaux (« SoftPOS ») est le moyen le moins cher de multiplier les points d'acceptation. Voir nos guides des [applications de paiement mobile](post:mobile-payment-apps-tunisia) et du [paiement en ligne](post:ecommerce-payments-tunisia).\n\n## Que change la loi de finances 2027 pour la fintech ?\n\n### TPE à 0 % de droits de douane, sanctions de la facture électronique repoussées à 2028\n\nLa loi de finances 2027 (loi n° 2026-22) a été adoptée par le Parlement les 4 et 6 décembre et publiée au JORT le 11 décembre, selon [e-tafakna](https://e-tafakna.com/fr/blog/loi-de-finances-2027-tunisie-ce-que-larp-et-le-cnrd-ont-vot%C3%A9) et [TEIF](https://www.teif.tn/blog/ressources-actualites-2/facture-electronique-loi-de-finances-2027-27). Le 20 décembre, [Challenges](https://www.challenges.tn/economie/economie-numerique-tunisienne-ce-que-change-la-lf-2027/) a résumé ce qu'elle change pour l'économie numérique :\n\n- **0 % de droits de douane sur les terminaux de paiement (TPE)**, et des droits réduits sur les équipements réseau (de 30 % à 10 %).\n- **Facture électronique :** l'obligation demeure, mais les sanctions pour factures papier ne s'appliquent plus qu'à partir du **1er janvier 2028** au lieu de juillet 2025. Selon TEIF, l'amende sera de 100 à 500 dinars par facture, plafonnée à 50 000 dinars.\n- **Startups :** 10 millions de dinars pour les startups labellisées. Challenges parle de prêts participatifs sans intérêts, e-tafakna de financement en fonds propres ; les textes d'application trancheront.\n\nNotre analyse du [projet de loi de finances 2027](post:tunisia-finance-law-2027-fintech) donne le contexte, et le [suivi réglementaire](page:tracker) recense chaque texte.\n\n## Que montrent les chiffres de la BCT ?\n\n### Le cash continue de grimper, réserves à 88 jours\n\nSelon les données provisoires de la BCT reprises par [La Presse](https://www.lapresse.tn/2026/12/17/tunisie-les-reserves-en-devises-couvrent-88-jours-dimportation) le 17 décembre, les billets et monnaies en circulation ont atteint **29 355 millions de dinars au 15 décembre 2026**, et les avoirs nets en devises **23 504 millions de dinars au 16 décembre, soit 88 jours d'importation**. Le taux du marché monétaire a été de 6,9 % en moyenne en novembre. Le cash progresse malgré l'essor des cartes et des wallets, un paradoxe que nous expliquons dans [l'économie du cash en Tunisie](post:cash-economy-tunisia).\n\n## Quoi de neuf côté banques ?\n\n### Zitouna signe une offre pour les médecins\n\n[Banque Zitouna](https://www.ilboursa.com/marches/banque-zitouna-et-le-conseil-national-de-l-ordre-des-medecins-de-tunisie-signent-une-convention-de-partenariat_66443) a signé le 18 décembre une convention avec le Conseil national de l'Ordre des médecins. Les médecins inscrits bénéficient de financements islamiques (mourabaha pour l'équipement et l'aménagement des cabinets, ijara pour les projets d'investissement), de conditions préférentielles, d'une assurance takaful et d'un circuit de traitement accéléré. Aucun montant n'a été communiqué. La filiale de paiement de Zitouna figure dans notre [annuaire](page:co-zitouna-payment), et le marché plus large dans [la fintech islamique en Tunisie](post:islamic-fintech-tunisia).\n\n### Amen Bank élue meilleure banque en Tunisie par Global Finance\n\nLe 20 décembre, [Amen Bank](https://www.webmanagercenter.com/2026/12/20/579675/amen-bank-elue-meilleure-banque-en-tunisie-pour-la-7%e1%b5%89-annee-consecutive/) a annoncé avoir été élue « Best Bank in Tunisia 2026 » par Global Finance, pour la septième année consécutive. L'article s'appuie sur le communiqué de la banque.\n\n## Et le financement des startups ?\n\n### La Tunisie absente du bilan MENA de novembre\n\nLe rapport de novembre de Wamda, résumé par [La Presse](https://www.lapresse.tn/2026/12/16/express-291/) le 16 décembre, recense **681,1 millions de dollars levés en 55 opérations** au Moyen-Orient et en Afrique du Nord, contre 40 millions en octobre, l'Arabie saoudite captant environ 79 % du total et la dette 67 %. La Tunisie n'y figure pas ; La Presse précise que cela ne signifie pas qu'aucune startup tunisienne n'a levé de fonds. Pour la tendance longue, voir [le financement des startups en Tunisie](post:tunisia-startup-funding-trends).\n\n## À suivre la semaine prochaine\n\n- **Entrée en vigueur de la circulaire 2026-10.** Le nouveau cadre de la BCT pour les établissements de paiement, publié le 25 septembre, s'applique trois mois après sa publication, soit vers le **25 décembre 2026** ([African Manager](https://africanmanager.com/contre-le-cash-la-bct-releve-les-retraits-en-especes/)). Les plafonds des wallets passent à 1 500, 5 000 et 20 000 dinars selon le niveau. Voir [les établissements de paiement en Tunisie](post:payment-institutions-tunisia).\n- **Réserve obligatoire des banques.** Décembre est le premier mois où les banques doivent immobiliser 3 % de leurs dépôts à vue à la BCT au lieu de 1 %, soit environ 737 millions de dinars de plus selon [Challenges](https://www.challenges.tn/economie/bct-le-gouverneur-exhorte-les-banques-a-financer-l-economie-reelle-2/).\n- **Le SoftPOS s'étend.** Le 21 décembre, juste après cette période, l'ATB a annoncé ATB TAPPY avec WEPAY ([Webmanagercenter](https://www.webmanagercenter.com/2026/12/21/579682/atb-tappy-le-smartphone-devient-un-terminal-de-paiement/)). D'autres banques devraient suivre.",
+    "faq": [
+      {
+        "q": "Quelles ont été les principales actualités fintech en Tunisie la semaine du 14 décembre 2026 ?",
+        "a": "Le lancement d'AMEN Pay'APP par Amen Bank, les analyses de la loi de finances 2027 (0 % de droits sur les TPE, sanctions de la facture électronique repoussées à 2028), les nouveaux chiffres de la BCT sur le cash et les réserves, une offre de Banque Zitouna pour les médecins et le rapport de Wamda pour novembre, où la Tunisie n'apparaît pas."
+      },
+      {
+        "q": "Qu'est-ce que le SoftPOS ?",
+        "a": "Le SoftPOS permet à un commerçant d'accepter les paiements par carte sans contact sur un smartphone NFC, sans terminal dédié. AMEN Pay'APP d'Amen Bank fonctionne sur Android et accepte les cartes nationales et internationales."
+      },
+      {
+        "q": "Quand commencent les sanctions de la facture électronique en Tunisie ?",
+        "a": "Avec la loi de finances 2027, les sanctions pour factures papier s'appliquent à partir du 1er janvier 2028. L'obligation d'émettre des factures électroniques au format TEIF via la plateforme El Fatoora reste en vigueur."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Innovation bancaire : AMEN BANK transforme le smartphone en terminal de paiement",
+      "publisher": "Webmanagercenter (16 Dec. 2026)",
+      "url": "https://www.webmanagercenter.com/2026/12/16/579431/innovation-bancaire-amen-bank-transforme-le-smartphone-en-terminal-de-paiement/"
+    },
+    {
+      "title": "AMEN BANK lance AMEN Pay'APP : le smartphone devient un terminal de paiement",
+      "publisher": "Tuniscope (11 Dec. 2026)",
+      "url": "https://www.tuniscope.com/article/446604/banque/business/amen-bank-lance-amen-pay-app-le-smartphone-devient-un-terminal-de-paiement-583110"
+    },
+    {
+      "title": "Économie numérique tunisienne : ce que change la LF 2027",
+      "publisher": "Challenges (20 Dec. 2026)",
+      "url": "https://www.challenges.tn/economie/economie-numerique-tunisienne-ce-que-change-la-lf-2027/"
+    },
+    {
+      "title": "Facture électronique : la loi de finances 2027 reporte les sanctions à 2028",
+      "publisher": "TEIF (11 Dec. 2026)",
+      "url": "https://www.teif.tn/blog/ressources-actualites-2/facture-electronique-loi-de-finances-2027-27"
+    },
+    {
+      "title": "Loi de finances 2027 Tunisie : ce que l'ARP et le CNRD ont voté",
+      "publisher": "e-tafakna (7 Dec. 2026)",
+      "url": "https://e-tafakna.com/fr/blog/loi-de-finances-2027-tunisie-ce-que-larp-et-le-cnrd-ont-vot%C3%A9"
+    },
+    {
+      "title": "Express : Startups, la Tunisie absente du bilan régional des financements",
+      "publisher": "La Presse (16 Dec. 2026)",
+      "url": "https://www.lapresse.tn/2026/12/16/express-291/"
+    },
+    {
+      "title": "Tunisie : les réserves en devises couvrent 88 jours d'importation",
+      "publisher": "La Presse (17 Dec. 2026)",
+      "url": "https://www.lapresse.tn/2026/12/17/tunisie-les-reserves-en-devises-couvrent-88-jours-dimportation"
+    },
+    {
+      "title": "Banque Zitouna et le Conseil National de l'Ordre des Médecins de Tunisie signent une convention de partenariat",
+      "publisher": "Ilboursa (18 Dec. 2026)",
+      "url": "https://www.ilboursa.com/marches/banque-zitouna-et-le-conseil-national-de-l-ordre-des-medecins-de-tunisie-signent-une-convention-de-partenariat_66443"
+    },
+    {
+      "title": "AMEN BANK élue meilleure banque en Tunisie pour la 7e année consécutive",
+      "publisher": "Webmanagercenter (20 Dec. 2026)",
+      "url": "https://www.webmanagercenter.com/2026/12/20/579675/amen-bank-elue-meilleure-banque-en-tunisie-pour-la-7%e1%b5%89-annee-consecutive/"
+    },
+    {
+      "title": "Contre le cash, la BCT relève les retraits en espèces",
+      "publisher": "African Manager (13 Oct. 2026)",
+      "url": "https://africanmanager.com/contre-le-cash-la-bct-releve-les-retraits-en-especes/"
+    },
+    {
+      "title": "Réserve obligatoire BCT : 737 MDT à immobiliser dès décembre",
+      "publisher": "Challenges (30 Nov. 2026)",
+      "url": "https://www.challenges.tn/economie/bct-le-gouverneur-exhorte-les-banques-a-financer-l-economie-reelle-2/"
+    },
+    {
+      "title": "ATB TAPPY : le smartphone devient un terminal de paiement",
+      "publisher": "Webmanagercenter (21 Dec. 2026)",
+      "url": "https://www.webmanagercenter.com/2026/12/21/579682/atb-tappy-le-smartphone-devient-un-terminal-de-paiement/"
+    }
+  ]
+}

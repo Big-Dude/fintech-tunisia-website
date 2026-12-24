@@ -1,0 +1,196 @@
+{
+  "slug": "softpos-tap-to-pay-tunisia",
+  "category": "payments",
+  "cover_motif": "phone-wallet",
+  "date": "2026-12-24",
+  "stats": [
+    {
+      "value": "45,900",
+      "label_en": "Payment terminals (TPE) in Tunisia, Sept. 2026",
+      "label_fr": "Terminaux de paiement (TPE) en Tunisie, sept. 2026",
+      "source": "BCT via Tunisie Numérique, Nov. 2026"
+    },
+    {
+      "value": "41.3M",
+      "label_en": "Contactless card payments, Jan–Sept 2026 (+18.6%)",
+      "label_fr": "Paiements sans contact par carte, janv.–sept. 2026 (+18,6 %)",
+      "source": "BCT via Tunisie Numérique, Nov. 2026"
+    },
+    {
+      "value": "56%",
+      "label_en": "Share of card operations that were cash withdrawals",
+      "label_fr": "Part des opérations par carte qui sont des retraits",
+      "source": "BCT via Tunisie Numérique, Nov. 2026"
+    },
+    {
+      "value": "1.3%",
+      "label_en": "Fee per transaction listed by WEPAY (not verified by us)",
+      "label_fr": "Commission par transaction affichée par WEPAY (non vérifiée)",
+      "source": "African Manager, Dec. 2026"
+    }
+  ],
+  "chart": {
+    "title_en": "Electronic payment operations in Tunisia, Jan–Sept 2026 (millions)",
+    "title_fr": "Opérations de paiement électronique en Tunisie, janv.–sept. 2026 (millions)",
+    "unit": "M",
+    "bars": [
+      {
+        "label_en": "Card cash withdrawals (about)",
+        "label_fr": "Retraits par carte (environ)",
+        "value": 76.0
+      },
+      {
+        "label_en": "Contactless card payments",
+        "label_fr": "Paiements sans contact",
+        "value": 41.3
+      },
+      {
+        "label_en": "Online card payments",
+        "label_fr": "Paiements en ligne",
+        "value": 18.0
+      },
+      {
+        "label_en": "Mobile payments",
+        "label_fr": "Paiements mobiles",
+        "value": 7.1
+      }
+    ],
+    "source_name": "BCT, via Tunisie Numérique (10 Nov. 2026); withdrawals = 56% of 135.7M operations",
+    "source_url": "https://www.tunisienumerique.com/cartes-bancaires-plus-de-1357-millions-doperations-pour-un-montant-de-244-milliards-de-dinars-a-fin-septembre-2026/"
+  },
+  "en": {
+    "title": "SoftPOS in Tunisia: Accepting Card Payments on Your Phone",
+    "meta_description": "SoftPOS in Tunisia: how tap to pay on phone works, who offers it (AMEN Pay'APP, ATB TAPPY, WEPAY), fees, limits and how merchants can start.",
+    "excerpt": "Tunisia has 6 million cards but only 45,900 terminals. Amen Bank and ATB now let merchants accept cards on an Android phone. How it works, costs and limits.",
+    "keywords": [
+      "SoftPOS Tunisia",
+      "tap to pay Tunisia",
+      "AMEN Pay'APP",
+      "ATB TAPPY",
+      "WEPAY TAPPY",
+      "accept card payments on phone Tunisia",
+      "TPE Tunisie"
+    ],
+    "tags": [
+      "Payments",
+      "Merchants",
+      "Guide"
+    ],
+    "key_takeaways": [
+      "SoftPOS lets merchants accept contactless cards on an NFC Android phone without a separate terminal.",
+      "Three offers are public in Tunisia: WEPAY TAPPY (2025), ATB TAPPY and Amen Bank's AMEN Pay'APP (both December 2026).",
+      "Tunisia had only 45,900 payment terminals in September 2026, while 56% of card operations were still cash withdrawals.",
+      "Fees, contactless limits, PIN entry and certification are not published by the banks; merchants should ask in writing."
+    ],
+    "body": "Tunisia has more than 6 million bank cards but fewer than 46,000 card terminals. In December 2026, two banks moved to close that gap with the same idea: turn the merchant's own smartphone into the terminal. This guide explains what SoftPOS (\"tap to pay on phone\") is, who offers it in Tunisia, what it costs as far as public sources show, and what is still unclear.\n\n## What is SoftPOS?\n\nSoftPOS (software point of sale) is an app that lets a merchant accept a contactless card on a phone or tablet with an NFC chip. The customer taps the card, or a phone or watch holding a card, on the back of the merchant's device. No separate payment terminal (TPE) is needed.\n\nSecurity is handled in software. The global card-security body, the PCI Security Standards Council, published a dedicated standard for this in November 2022, called [MPoC](https://www.pcisecuritystandards.org/about_us/press_releases/pci-ssc-publishes-new-standard-for-mobile-payment-solutions/) (Mobile Payments on COTS, for \"commercial off-the-shelf\" devices such as phones). It covers contactless card reading and, for solutions that support it, PIN entry on the same device.\n\n## Who offers SoftPOS in Tunisia?\n\nThree offers are public as of late December 2026:\n\n- **WEPAY TAPPY.** The Tunisian start-up WEPAY launched TAPPY in February 2025 and called it \"the first Soft POS solution in Tunisia\", according to [Managers](https://managers.tn/2025/02/17/wepay-lance-tappy-la-premiere-solution-soft-pos-en-tunisie/). It runs on NFC Android phones and tablets, in French, Arabic, Tunisian dialect and English, and supports amount entry, cancellations, receipts and a transaction history. WEPAY also offers a kit to build payments into other apps and cash-register software.\n- **ATB TAPPY.** Arab Tunisian Bank and WEPAY announced a co-branded version on 12 December 2026, [African Manager](https://africanmanager.com/atb-tappy-le-smartphone-du-commercant-devient-terminal-de-paiement/) reported. It needs Android 11 or later and at least 2 GB of RAM. The two companies have worked together since a payment-facilitation agreement in May 2024, according to [Webmanagercenter](https://www.webmanagercenter.com/2026/12/21/579682/atb-tappy-le-smartphone-devient-un-terminal-de-paiement/).\n- **AMEN Pay'APP.** Amen Bank launched its own app on 11 December 2026. It accepts contactless national and international cards on NFC Android phones, sends receipts by SMS and offers a dashboard, according to [Webmanagercenter](https://www.webmanagercenter.com/2026/12/16/579431/innovation-bancaire-amen-bank-transforme-le-smartphone-en-terminal-de-paiement/). Merchants download it from Google Play and open a merchant account with the bank.\n\nAll three are Android-only. None of the sources mentions an iPhone version.\n\n## Why does it matter for Tunisian merchants?\n\nThe numbers explain the interest. According to BCT data reported by [Tunisie Numérique](https://www.tunisienumerique.com/cartes-bancaires-plus-de-1357-millions-doperations-pour-un-montant-de-244-milliards-de-dinars-a-fin-septembre-2026/), Tunisians made **135.7 million card operations worth TND 24.4 billion** in the first nine months of 2026, but **56% were cash withdrawals**. Contactless (proximity) payments reached **41.3 million** (+18.6% year on year), and there were only **45,900 terminals** in the whole country, up 6.5% since the end of 2025.\n\nFor a small shop, a delivery driver or a craftsman, a terminal means buying or renting hardware and signing a contract with a bank. A SoftPOS app only needs a recent phone. That is why the banks target retailers, artisans, freelancers, delivery workers and itinerant traders. It also fits the BCT's push to reduce cash, which we explain in [Tunisia's cash economy](post:cash-economy-tunisia), and the latest [payment statistics](post:tunisia-payment-statistics-2026).\n\n## How much does SoftPOS cost in Tunisia?\n\nPublic pricing is thin. African Manager says WEPAY's website lists **1.3% per transaction** for Tunisian merchants; we could not check that page ourselves. ATB and Amen Bank have not published their merchant fees, and neither has said whether there is a monthly charge. Merchants should ask their bank for the full fee schedule before signing.\n\nHardware costs may also fall on the classic side: the [2027 finance law](https://www.challenges.tn/economie/economie-numerique-tunisienne-ce-que-change-la-lf-2027/) sets customs duty on payment terminals at 0%. That helps banks that keep deploying TPEs alongside SoftPOS.\n\n## What is still unclear?\n\nSeveral points matter for merchants and none is covered in the announcements:\n\n- **Transaction limits.** Contactless payments are usually capped without a PIN. The banks have not said what limit applies, or whether customers can type a PIN on the merchant's phone.\n- **Certification.** Amen Bank says it follows \"PCI security standards\", and WEPAY says it passed \"international certifications\" for the Tunisian market, but neither names the certification (such as MPoC).\n- **Settlement.** The announcements do not say how quickly money reaches the merchant's account.\n- **Interoperability.** Société Monétique Tunisie, the national card switch, got a new head in November 2026, and [iT News](https://it-news.tn/2026/11/03/nizar-chaddad-bras-arme-des-paiements-digitaux-a-la-tete-de-monetique-tunisie-transition-acceleree-vers-le-cashless/) says his priorities include interoperability for QR codes, contactless and mobile terminals. The BCT's half-year report also lists a national contactless scheme called \"White-EMV\" among projects in progress ([Challenges](https://www.challenges.tn/economie/paiements-en-tunisie-le-mobile-et-le-commerce-en-forte-hausse-au-s1-2026-bct/)).\n\n## How can a merchant start?\n\n1. Check the phone: Android with NFC, and for ATB TAPPY Android 11 or later with 2 GB of RAM.\n2. Ask your bank whether it offers SoftPOS. Today that means Amen Bank or ATB (through WEPAY); WEPAY also works with merchants directly.\n3. Ask for the fees in writing: per-transaction rate, monthly fee, settlement time and contactless limit.\n4. Download the app from Google Play and activate the merchant account. Expect identity checks, as with any merchant contract.\n\nFor a broader view of how Tunisians pay, see our guides to [mobile payment apps](post:mobile-payment-apps-tunisia), [e-commerce payments](post:ecommerce-payments-tunisia) and [payment institutions](post:payment-institutions-tunisia). Companies building terminals and kiosks, such as [PayPos](page:co-paypos), and the national switch [Monétique Tunisie](page:co-monetique-tunisie) are listed in our directory.\n\n## Why it matters\n\nSoftPOS will not replace the terminal in supermarkets, but it can bring card acceptance to the many small sellers who still only take cash. With two banks launching in the same week, 2027 will show whether pricing and limits are attractive enough for them to switch.",
+    "faq": [
+      {
+        "q": "What is SoftPOS?",
+        "a": "SoftPOS is an app that turns an NFC phone or tablet into a card terminal. The customer taps a contactless card or phone on the merchant's device; no separate terminal is needed."
+      },
+      {
+        "q": "Which banks offer SoftPOS in Tunisia?",
+        "a": "As of December 2026, Amen Bank (AMEN Pay'APP) and Arab Tunisian Bank (ATB TAPPY, with WEPAY). WEPAY also offers its own TAPPY app, launched in February 2025."
+      },
+      {
+        "q": "Does SoftPOS work on iPhone in Tunisia?",
+        "a": "The Tunisian offers announced so far work on Android phones with NFC. None of the announcements mentions an iPhone version."
+      },
+      {
+        "q": "How much does SoftPOS cost?",
+        "a": "Public pricing is limited. African Manager reports that WEPAY lists 1.3% per transaction; ATB and Amen Bank have not published their fees. Ask your bank for the full fee schedule."
+      }
+    ]
+  },
+  "fr": {
+    "title": "SoftPOS en Tunisie : accepter la carte sur son téléphone",
+    "meta_description": "SoftPOS en Tunisie : fonctionnement du tap to pay sur téléphone, offres (AMEN Pay'APP, ATB TAPPY, WEPAY), tarifs, plafonds et démarches pour les commerçants.",
+    "excerpt": "La Tunisie a 6 millions de cartes mais 45 900 TPE. Amen Bank et l'ATB permettent désormais d'encaisser sur un téléphone Android. Fonctionnement, coûts, limites.",
+    "keywords": [
+      "SoftPOS Tunisie",
+      "tap to pay Tunisie",
+      "AMEN Pay'APP",
+      "ATB TAPPY",
+      "WEPAY TAPPY",
+      "encaisser carte smartphone Tunisie",
+      "TPE Tunisie"
+    ],
+    "tags": [
+      "Paiements",
+      "Commerçants",
+      "Guide"
+    ],
+    "key_takeaways": [
+      "Le SoftPOS permet d'accepter les cartes sans contact sur un téléphone Android NFC, sans terminal séparé.",
+      "Trois offres sont publiques en Tunisie : WEPAY TAPPY (2025), ATB TAPPY et AMEN Pay'APP d'Amen Bank (décembre 2026).",
+      "La Tunisie ne comptait que 45 900 TPE en septembre 2026, et 56 % des opérations par carte étaient encore des retraits.",
+      "Commissions, plafonds sans contact, saisie du PIN et certification ne sont pas publiés : les commerçants doivent les demander par écrit."
+    ],
+    "body": "La Tunisie compte plus de 6 millions de cartes bancaires mais moins de 46 000 terminaux de paiement. En décembre 2026, deux banques ont voulu réduire cet écart avec la même idée : faire du smartphone du commerçant le terminal. Ce guide explique ce qu'est le SoftPOS (« tap to pay » sur téléphone), qui le propose en Tunisie, ce qu'il coûte d'après les sources publiques et ce qui reste flou.\n\n## Qu'est-ce que le SoftPOS ?\n\nLe SoftPOS (point de vente logiciel) est une application qui permet à un commerçant d'accepter une carte sans contact sur un téléphone ou une tablette dotés d'une puce NFC. Le client approche sa carte, ou un téléphone ou une montre contenant sa carte, du dos de l'appareil du commerçant. Aucun terminal de paiement (TPE) séparé n'est nécessaire.\n\nLa sécurité est assurée par le logiciel. L'organisme mondial de sécurité des cartes, le PCI Security Standards Council, a publié en novembre 2022 une norme dédiée, [MPoC](https://www.pcisecuritystandards.org/about_us/press_releases/pci-ssc-publishes-new-standard-for-mobile-payment-solutions/) (Mobile Payments on COTS, pour les appareils « du commerce » comme les téléphones). Elle couvre la lecture sans contact et, pour les solutions qui le permettent, la saisie du code PIN sur le même appareil.\n\n## Qui propose le SoftPOS en Tunisie ?\n\nTrois offres sont publiques fin décembre 2026 :\n\n- **WEPAY TAPPY.** La startup tunisienne WEPAY a lancé TAPPY en février 2025 en la présentant comme « la première solution Soft POS en Tunisie », selon [Managers](https://managers.tn/2025/02/17/wepay-lance-tappy-la-premiere-solution-soft-pos-en-tunisie/). Elle fonctionne sur les téléphones et tablettes Android NFC, en français, arabe, dialecte tunisien et anglais, et permet la saisie du montant, les annulations, les reçus et l'historique. WEPAY propose aussi un kit pour intégrer le paiement dans d'autres applications et logiciels de caisse.\n- **ATB TAPPY.** L'Arab Tunisian Bank et WEPAY ont annoncé une version co-brandée le 12 décembre 2026, selon [African Manager](https://africanmanager.com/atb-tappy-le-smartphone-du-commercant-devient-terminal-de-paiement/). Elle demande Android 11 ou plus et au moins 2 Go de RAM. Les deux sociétés collaborent depuis un accord de facilitation de paiement signé en mai 2024, selon [Webmanagercenter](https://www.webmanagercenter.com/2026/12/21/579682/atb-tappy-le-smartphone-devient-un-terminal-de-paiement/).\n- **AMEN Pay'APP.** Amen Bank a lancé sa propre application le 11 décembre 2026. Elle accepte les cartes sans contact nationales et internationales sur les téléphones Android NFC, envoie les reçus par SMS et propose un tableau de bord, selon [Webmanagercenter](https://www.webmanagercenter.com/2026/12/16/579431/innovation-bancaire-amen-bank-transforme-le-smartphone-en-terminal-de-paiement/). Le commerçant la télécharge sur Google Play et ouvre un compte marchand auprès de la banque.\n\nLes trois offres sont réservées à Android. Aucune source ne mentionne de version iPhone.\n\n## Pourquoi est-ce important pour les commerçants tunisiens ?\n\nLes chiffres expliquent l'intérêt. Selon les données de la BCT reprises par [Tunisie Numérique](https://www.tunisienumerique.com/cartes-bancaires-plus-de-1357-millions-doperations-pour-un-montant-de-244-milliards-de-dinars-a-fin-septembre-2026/), les Tunisiens ont réalisé **135,7 millions d'opérations par carte pour 24,4 milliards de dinars** sur les neuf premiers mois de 2026, mais **56 % étaient des retraits d'espèces**. Les paiements sans contact (de proximité) ont atteint **41,3 millions** (+18,6 % sur un an), et le pays ne comptait que **45 900 TPE**, en hausse de 6,5 % depuis fin 2025.\n\nPour une petite boutique, un livreur ou un artisan, un terminal suppose d'acheter ou de louer un appareil et de signer un contrat avec une banque. Une application SoftPOS demande seulement un téléphone récent. C'est pourquoi les banques visent les commerçants, artisans, freelances, livreurs et vendeurs ambulants. Cela rejoint aussi la volonté de la BCT de réduire le cash, que nous expliquons dans [l'économie du cash en Tunisie](post:cash-economy-tunisia), et les derniers [chiffres des paiements](post:tunisia-payment-statistics-2026).\n\n## Combien coûte le SoftPOS en Tunisie ?\n\nLes tarifs publics sont rares. African Manager indique que le site de WEPAY affiche **1,3 % par transaction** pour les commerçants tunisiens ; nous n'avons pas pu vérifier cette page nous-mêmes. L'ATB et Amen Bank n'ont pas publié leurs commissions et n'ont pas précisé s'il existe un abonnement mensuel. Les commerçants doivent demander la grille complète à leur banque avant de signer.\n\nCôté matériel classique, la [loi de finances 2027](https://www.challenges.tn/economie/economie-numerique-tunisienne-ce-que-change-la-lf-2027/) fixe à 0 % les droits de douane sur les terminaux de paiement, ce qui aide les banques qui continuent de déployer des TPE à côté du SoftPOS.\n\n## Qu'est-ce qui reste flou ?\n\nPlusieurs points comptent pour les commerçants et aucune annonce ne les précise :\n\n- **Plafonds.** Les paiements sans contact sont en général plafonnés sans code PIN. Les banques n'ont pas indiqué la limite applicable, ni si le client peut saisir son code sur le téléphone du commerçant.\n- **Certification.** Amen Bank dit respecter les « standards de sécurité PCI » et WEPAY dit avoir obtenu des « certifications internationales » pour le marché tunisien, mais aucune ne nomme la certification (comme MPoC).\n- **Règlement.** Les annonces ne disent pas en combien de temps l'argent arrive sur le compte du commerçant.\n- **Interopérabilité.** La Société Monétique Tunisie, le switch national, a un nouveau dirigeant depuis novembre 2026, et [iT News](https://it-news.tn/2026/11/03/nizar-chaddad-bras-arme-des-paiements-digitaux-a-la-tete-de-monetique-tunisie-transition-acceleree-vers-le-cashless/) cite parmi ses priorités l'interopérabilité du QR code, du sans contact et des terminaux mobiles. Le rapport semestriel de la BCT liste aussi un schéma national de paiement sans contact, « White-EMV », parmi les projets en cours ([Challenges](https://www.challenges.tn/economie/paiements-en-tunisie-le-mobile-et-le-commerce-en-forte-hausse-au-s1-2026-bct/)).\n\n## Comment un commerçant peut-il commencer ?\n\n1. Vérifier son téléphone : Android avec NFC, et pour ATB TAPPY Android 11 ou plus avec 2 Go de RAM.\n2. Demander à sa banque si elle propose le SoftPOS. Aujourd'hui, cela concerne Amen Bank ou l'ATB (via WEPAY) ; WEPAY travaille aussi directement avec des commerçants.\n3. Demander les tarifs par écrit : commission par transaction, frais mensuels, délai de règlement et plafond sans contact.\n4. Télécharger l'application sur Google Play et activer le compte marchand. Des vérifications d'identité sont à prévoir, comme pour tout contrat commerçant.\n\nPour une vue plus large des paiements en Tunisie, voir nos guides des [applications de paiement mobile](post:mobile-payment-apps-tunisia), du [paiement en ligne](post:ecommerce-payments-tunisia) et des [établissements de paiement](post:payment-institutions-tunisia). Les entreprises de terminaux et de bornes comme [PayPos](page:co-paypos), et le switch national [Monétique Tunisie](page:co-monetique-tunisie), figurent dans notre annuaire.\n\n## Pourquoi c'est important\n\nLe SoftPOS ne remplacera pas le terminal des supermarchés, mais il peut apporter le paiement par carte aux nombreux petits vendeurs qui n'acceptent encore que le cash. Avec deux banques qui se lancent la même semaine, 2027 dira si les tarifs et les plafonds sont assez attractifs pour qu'ils franchissent le pas.",
+    "faq": [
+      {
+        "q": "Qu'est-ce que le SoftPOS ?",
+        "a": "Le SoftPOS est une application qui transforme un téléphone ou une tablette NFC en terminal de paiement. Le client approche sa carte ou son téléphone de l'appareil du commerçant ; aucun TPE séparé n'est nécessaire."
+      },
+      {
+        "q": "Quelles banques proposent le SoftPOS en Tunisie ?",
+        "a": "En décembre 2026, Amen Bank (AMEN Pay'APP) et l'Arab Tunisian Bank (ATB TAPPY, avec WEPAY). WEPAY propose aussi sa propre application TAPPY, lancée en février 2025."
+      },
+      {
+        "q": "Le SoftPOS fonctionne-t-il sur iPhone en Tunisie ?",
+        "a": "Les offres tunisiennes annoncées fonctionnent sur les téléphones Android NFC. Aucune annonce ne mentionne de version iPhone."
+      },
+      {
+        "q": "Combien coûte le SoftPOS ?",
+        "a": "Les tarifs publics sont limités. Selon African Manager, WEPAY affiche 1,3 % par transaction ; l'ATB et Amen Bank n'ont pas publié leurs commissions. Demandez la grille complète à votre banque."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "WEPAY lance TAPPY, la première solution Soft POS en Tunisie",
+      "publisher": "Managers (17 Feb. 2025)",
+      "url": "https://managers.tn/2025/02/17/wepay-lance-tappy-la-premiere-solution-soft-pos-en-tunisie/"
+    },
+    {
+      "title": "ATB TAPPY : le smartphone du commerçant devient terminal de paiement",
+      "publisher": "African Manager (15 Dec. 2026)",
+      "url": "https://africanmanager.com/atb-tappy-le-smartphone-du-commercant-devient-terminal-de-paiement/"
+    },
+    {
+      "title": "ATB TAPPY : le smartphone devient un terminal de paiement",
+      "publisher": "Webmanagercenter (21 Dec. 2026)",
+      "url": "https://www.webmanagercenter.com/2026/12/21/579682/atb-tappy-le-smartphone-devient-un-terminal-de-paiement/"
+    },
+    {
+      "title": "Innovation bancaire : AMEN BANK transforme le smartphone en terminal de paiement",
+      "publisher": "Webmanagercenter (16 Dec. 2026)",
+      "url": "https://www.webmanagercenter.com/2026/12/16/579431/innovation-bancaire-amen-bank-transforme-le-smartphone-en-terminal-de-paiement/"
+    },
+    {
+      "title": "Cartes bancaires : plus de 135,7 millions d'opérations à fin septembre 2026",
+      "publisher": "Tunisie Numérique (10 Nov. 2026)",
+      "url": "https://www.tunisienumerique.com/cartes-bancaires-plus-de-1357-millions-doperations-pour-un-montant-de-244-milliards-de-dinars-a-fin-septembre-2026/"
+    },
+    {
+      "title": "Paiements en Tunisie : le mobile et l'e-commerce en forte hausse au S1 2026 (BCT)",
+      "publisher": "Challenges (14 Aug. 2026)",
+      "url": "https://www.challenges.tn/economie/paiements-en-tunisie-le-mobile-et-le-commerce-en-forte-hausse-au-s1-2026-bct/"
+    },
+    {
+      "title": "Nizar Chaddad à la tête de Monétique Tunisie",
+      "publisher": "iT News (3 Nov. 2026)",
+      "url": "https://it-news.tn/2026/11/03/nizar-chaddad-bras-arme-des-paiements-digitaux-a-la-tete-de-monetique-tunisie-transition-acceleree-vers-le-cashless/"
+    },
+    {
+      "title": "PCI SSC publishes new standard for mobile payment solutions",
+      "publisher": "PCI Security Standards Council (16 Nov. 2022)",
+      "url": "https://www.pcisecuritystandards.org/about_us/press_releases/pci-ssc-publishes-new-standard-for-mobile-payment-solutions/"
+    },
+    {
+      "title": "Économie numérique tunisienne : ce que change la LF 2027",
+      "publisher": "Challenges (20 Dec. 2026)",
+      "url": "https://www.challenges.tn/economie/economie-numerique-tunisienne-ce-que-change-la-lf-2027/"
+    }
+  ]
+}
